@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T09:57:51+00:00",
+  "updated_at": "2026-11-30T11:13:56+00:00",
   "week": "2026-11-22",
   "catalogs": {
     "malaysia_movies": [
@@ -332,22 +332,10 @@
         "weeks_in_top10": null
       },
       {
-        "id": "tt0082933",
-        "title": "Possession",
-        "poster": "https://images.justwatch.com/poster/346193996/s718/possession-1981.jpg",
-        "rank": 8,
-        "type": "movie",
-        "region": "shudder",
-        "url": "https://www.justwatch.com/us/movie/possession-1981",
-        "description": "A young woman left her family for an unspecified reason. The husband determines to find out the truth and starts following his wife. At first, he suspects that a man is involved. But gradually, he finds out more and more strange behaviors and bizarre incidents that indicate something more than a possessed love affair.",
-        "imdb_id": "tt0082933",
-        "weeks_in_top10": null
-      },
-      {
         "id": "tt14966898",
         "title": "Late Night with the Devil",
         "poster": "https://images.justwatch.com/poster/312745008/s718/late-night-with-the-devil.jpg",
-        "rank": 9,
+        "rank": 8,
         "type": "movie",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/movie/late-night-with-the-devil",
@@ -359,7 +347,7 @@
         "id": "tt3986820",
         "title": "The Endless",
         "poster": "https://images.justwatch.com/poster/63461860/s718/the-endless.jpg",
-        "rank": 10,
+        "rank": 9,
         "type": "movie",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/movie/the-endless",
@@ -371,12 +359,24 @@
         "id": "tt4267026",
         "title": "Hell House LLC",
         "poster": "https://images.justwatch.com/poster/216335321/s718/hell-house-llc.jpg",
-        "rank": 11,
+        "rank": 10,
         "type": "movie",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/movie/hell-house-llc",
         "description": "Five years after an unexplained malfunction causes the death of 15 tour-goers and staff on the opening night of a Halloween haunted house tour, a documentary crew travels back to the scene of the tragedy to find out what really happened.",
         "imdb_id": "tt4267026",
+        "weeks_in_top10": null
+      },
+      {
+        "id": "tt0082933",
+        "title": "Possession",
+        "poster": "https://images.justwatch.com/poster/346193996/s718/possession-1981.jpg",
+        "rank": 11,
+        "type": "movie",
+        "region": "shudder",
+        "url": "https://www.justwatch.com/us/movie/possession-1981",
+        "description": "A young woman left her family for an unspecified reason. The husband determines to find out the truth and starts following his wife. At first, he suspects that a man is involved. But gradually, he finds out more and more strange behaviors and bizarre incidents that indicate something more than a possessed love affair.",
+        "imdb_id": "tt0082933",
         "weeks_in_top10": null
       },
       {
@@ -392,22 +392,10 @@
         "weeks_in_top10": null
       },
       {
-        "id": "tt37671737",
-        "title": "Buffet Infinity",
-        "poster": "https://images.justwatch.com/poster/344639065/s718/buffet-infinity.jpg",
-        "rank": 13,
-        "type": "movie",
-        "region": "shudder",
-        "url": "https://www.justwatch.com/us/movie/buffet-infinity",
-        "description": "When a massive monster buffet threatens their Alberta county, local business owners star in low-budget TV commercials that mask a dark conspiracy and unleash terrifying supernatural powers.",
-        "imdb_id": "tt37671737",
-        "weeks_in_top10": null
-      },
-      {
         "id": "tt3289956",
         "title": "The Autopsy of Jane Doe",
         "poster": "https://images.justwatch.com/poster/27130792/s718/the-autopsy-of-jane-doe.jpg",
-        "rank": 14,
+        "rank": 13,
         "type": "movie",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/movie/the-autopsy-of-jane-doe",
@@ -416,22 +404,22 @@
         "weeks_in_top10": null
       },
       {
-        "id": "tt0200659",
-        "title": "Ghostwatch",
-        "poster": "https://images.justwatch.com/poster/302149912/s718/ghostwatch.jpg",
-        "rank": 15,
+        "id": "tt37671737",
+        "title": "Buffet Infinity",
+        "poster": "https://images.justwatch.com/poster/344639065/s718/buffet-infinity.jpg",
+        "rank": 14,
         "type": "movie",
         "region": "shudder",
-        "url": "https://www.justwatch.com/us/movie/ghostwatch",
-        "description": "On Halloween 1992, the BBC broadcasts an investigation into the supernatural, hosted by TV chat-show legend Michael Parkinson. Parky (assisted by Mike Smith, Sarah Greene and Craig Charles) and a camera crew attempt to discover the truth behind the most haunted house in Britain. This groundbreaking live television experiment does not go as planned, however.",
-        "imdb_id": "tt0200659",
+        "url": "https://www.justwatch.com/us/movie/buffet-infinity",
+        "description": "When a massive monster buffet threatens their Alberta county, local business owners star in low-budget TV commercials that mask a dark conspiracy and unleash terrifying supernatural powers.",
+        "imdb_id": "tt37671737",
         "weeks_in_top10": null
       },
       {
         "id": "tt2321549",
         "title": "The Babadook",
         "poster": "https://images.justwatch.com/poster/305408904/s718/the-babadook.jpg",
-        "rank": 16,
+        "rank": 15,
         "type": "movie",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/movie/the-babadook",
@@ -440,27 +428,39 @@
         "weeks_in_top10": null
       },
       {
-        "id": "tt30691214",
-        "title": "Forbidden Fruits",
-        "poster": "https://images.justwatch.com/poster/344650962/s718/forbidden-fruits-2026.jpg",
-        "rank": 17,
+        "id": "tt0200659",
+        "title": "Ghostwatch",
+        "poster": "https://images.justwatch.com/poster/302149912/s718/ghostwatch.jpg",
+        "rank": 16,
         "type": "movie",
         "region": "shudder",
-        "url": "https://www.justwatch.com/us/movie/forbidden-fruits-2026",
-        "description": "At a mall store, Apple leads a secret witch cult with coworkers Cherry and Fig. New hire Pumpkin questions their sisterhood, forcing them to confront inner darkness or meet violent ends.",
-        "imdb_id": "tt30691214",
+        "url": "https://www.justwatch.com/us/movie/ghostwatch",
+        "description": "On Halloween 1992, the BBC broadcasts an investigation into the supernatural, hosted by TV chat-show legend Michael Parkinson. Parky (assisted by Mike Smith, Sarah Greene and Craig Charles) and a camera crew attempt to discover the truth behind the most haunted house in Britain. This groundbreaking live television experiment does not go as planned, however.",
+        "imdb_id": "tt0200659",
         "weeks_in_top10": null
       },
       {
         "id": "tt12749596",
         "title": "Host",
         "poster": "https://images.justwatch.com/poster/197286564/s718/host.jpg",
-        "rank": 18,
+        "rank": 17,
         "type": "movie",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/movie/host",
         "description": "Six friends hire a medium to hold a séance via Zoom during lockdown — but they get far more than they bargained for as things quickly go wrong. When an evil spirit starts invading their homes, they begin to realise they might not survive the night.",
         "imdb_id": "tt12749596",
+        "weeks_in_top10": null
+      },
+      {
+        "id": "tt30691214",
+        "title": "Forbidden Fruits",
+        "poster": "https://images.justwatch.com/poster/344650962/s718/forbidden-fruits-2026.jpg",
+        "rank": 18,
+        "type": "movie",
+        "region": "shudder",
+        "url": "https://www.justwatch.com/us/movie/forbidden-fruits-2026",
+        "description": "At a mall store, Apple leads a secret witch cult with coworkers Cherry and Fig. New hire Pumpkin questions their sisterhood, forcing them to confront inner darkness or meet violent ends.",
+        "imdb_id": "tt30691214",
         "weeks_in_top10": null
       },
       {
@@ -514,10 +514,22 @@
         "weeks_in_top10": null
       },
       {
+        "id": "tt16294502",
+        "title": "Mayfair Witches",
+        "poster": "https://images.justwatch.com/poster/302268558/s718/anne-rices-mayfair-witches.jpg",
+        "rank": 3,
+        "type": "series",
+        "region": "shudder",
+        "url": "https://www.justwatch.com/us/tv-show/anne-rices-mayfair-witches",
+        "description": "An intuitive young neurosurgeon discovers that she is the unlikely heir to a family of witches. As she grapples with her newfound powers, she must contend with a sinister presence that has haunted her family for generations.",
+        "imdb_id": "tt16294502",
+        "weeks_in_top10": null
+      },
+      {
         "id": "tt8762206",
         "title": "Creepshow",
         "poster": "https://images.justwatch.com/poster/243849939/s718/creepshow.jpg",
-        "rank": 3,
+        "rank": 4,
         "type": "series",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/tv-show/creepshow",
@@ -529,7 +541,7 @@
         "id": "tt6289132",
         "title": "The Boulet Brothers' Dragula",
         "poster": "https://images.justwatch.com/poster/354771749/s718/the-boulet-brothers-dragula.jpg",
-        "rank": 4,
+        "rank": 5,
         "type": "series",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/tv-show/the-boulet-brothers-dragula",
@@ -541,24 +553,12 @@
         "id": "tt4820370",
         "title": "Channel Zero",
         "poster": "https://images.justwatch.com/poster/38108324/s718/channel-zero.jpg",
-        "rank": 5,
+        "rank": 6,
         "type": "series",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/tv-show/channel-zero",
         "description": "A horror anthology series inspired by “Creepypasta” online tales.",
         "imdb_id": "tt4820370",
-        "weeks_in_top10": null
-      },
-      {
-        "id": "tt16294502",
-        "title": "Mayfair Witches",
-        "poster": "https://images.justwatch.com/poster/302268558/s718/anne-rices-mayfair-witches.jpg",
-        "rank": 6,
-        "type": "series",
-        "region": "shudder",
-        "url": "https://www.justwatch.com/us/tv-show/anne-rices-mayfair-witches",
-        "description": "An intuitive young neurosurgeon discovers that she is the unlikely heir to a family of witches. As she grapples with her newfound powers, she must contend with a sinister presence that has haunted her family for generations.",
-        "imdb_id": "tt16294502",
         "weeks_in_top10": null
       },
       {
@@ -574,27 +574,27 @@
         "weeks_in_top10": null
       },
       {
-        "id": "tt2654620",
-        "title": "The Strain",
-        "poster": "https://images.justwatch.com/poster/21074466/s718/the-strain.jpg",
-        "rank": 8,
-        "type": "series",
-        "region": "shudder",
-        "url": "https://www.justwatch.com/us/tv-show/the-strain",
-        "description": "A high concept thriller that tells the story of Dr. Ephraim Goodweather, the head of the Center for Disease Control Canary Team in New York City. He and his team are called upon to investigate a mysterious viral outbreak with hallmarks of an ancient and evil strain of vampirism. As the strain spreads, Eph, his team, and an assembly of everyday New Yorkers, wage war for the fate of humanity itself.",
-        "imdb_id": "tt2654620",
-        "weeks_in_top10": null
-      },
-      {
         "id": "ts529925",
         "title": "The Terror: Devil in Silver",
         "poster": "https://images.justwatch.com/poster/346190367/s718/the-terror-devil-in-silver.jpg",
-        "rank": 9,
+        "rank": 8,
         "type": "series",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/tv-show/the-terror-devil-in-silver",
         "description": "Wrongfully committed to New Hyde Psychiatric Hospital, one man faces secretive doctors, dangerous patients, and something even worse …",
         "imdb_id": null,
+        "weeks_in_top10": null
+      },
+      {
+        "id": "tt2654620",
+        "title": "The Strain",
+        "poster": "https://images.justwatch.com/poster/21074466/s718/the-strain.jpg",
+        "rank": 9,
+        "type": "series",
+        "region": "shudder",
+        "url": "https://www.justwatch.com/us/tv-show/the-strain",
+        "description": "A high concept thriller that tells the story of Dr. Ephraim Goodweather, the head of the Center for Disease Control Canary Team in New York City. He and his team are called upon to investigate a mysterious viral outbreak with hallmarks of an ancient and evil strain of vampirism. As the strain spreads, Eph, his team, and an assembly of everyday New Yorkers, wage war for the fate of humanity itself.",
+        "imdb_id": "tt2654620",
         "weeks_in_top10": null
       },
       {
@@ -744,58 +744,10 @@
         "weeks_in_top10": null
       },
       {
-        "id": "tt29550683",
-        "title": "Whistle",
-        "poster": "https://images.justwatch.com/poster/343656655/s718/whistle-2026.jpg",
-        "rank": 2,
-        "type": "movie",
-        "region": "shudder",
-        "url": "https://www.justwatch.com/us/movie/whistle-2026",
-        "description": "When a misfit group of unwitting high school students stumbles upon a cursed Aztec Death Whistle, they discover that blowing it unleashes a terrifying sound that summons their future deaths to hunt them down.",
-        "imdb_id": "tt29550683",
-        "weeks_in_top10": null
-      },
-      {
-        "id": "tt35050712",
-        "title": "Saccharine",
-        "poster": "https://images.justwatch.com/poster/350189298/s718/saccharine.jpg",
-        "rank": 3,
-        "type": "movie",
-        "region": "shudder",
-        "url": "https://www.justwatch.com/us/movie/saccharine",
-        "description": "After succumbing to an obscure weight-loss craze involving the eating of human ashes, lovelorn medical student Hana finds herself haunted by the ghost of the person she's eating.",
-        "imdb_id": "tt35050712",
-        "weeks_in_top10": null
-      },
-      {
-        "id": "tt35670732",
-        "title": "Penny Lane Is Dead",
-        "poster": "https://images.justwatch.com/poster/355002762/s718/penny-lane-is-dead.jpg",
-        "rank": 4,
-        "type": "movie",
-        "region": "shudder",
-        "url": "https://www.justwatch.com/us/movie/penny-lane-is-dead",
-        "description": "Set in 1986, during a scorching Aussie summer, three best friends' celebration at a beach house turns into a blood-soaked fight for survival when a prank goes horribly wrong.",
-        "imdb_id": "tt35670732",
-        "weeks_in_top10": null
-      },
-      {
-        "id": "tt37694048",
-        "title": "New Group",
-        "poster": "https://images.justwatch.com/poster/356621526/s718/new-group.jpg",
-        "rank": 5,
-        "type": "movie",
-        "region": "shudder",
-        "url": "https://www.justwatch.com/us/movie/new-group",
-        "description": "Ai is a high school girl who feels suffocated by social pressure, but finds it hard to fight going with the flow. One day, the people in her school inexplicably start to form a human pyramid. The principal and other teachers start to act weird and encourage taking part in it, and the various gymnastic formations start to spread and take over the whole town. Eventually only Ai and Yuu, a transfer student who finds it hard to fit in, are left to rebel against the conformity madness.",
-        "imdb_id": "tt37694048",
-        "weeks_in_top10": null
-      },
-      {
         "id": "tt36647890",
         "title": "The Mortuary Assistant",
         "poster": "https://images.justwatch.com/poster/339866342/s718/the-mortuary-assistant.jpg",
-        "rank": 6,
+        "rank": 2,
         "type": "movie",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/movie/the-mortuary-assistant",
@@ -807,7 +759,7 @@
         "id": "tt33270103",
         "title": "Honey Bunch",
         "poster": "https://images.justwatch.com/poster/340729757/s718/honey-bunch.jpg",
-        "rank": 7,
+        "rank": 3,
         "type": "movie",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/movie/honey-bunch",
@@ -816,10 +768,46 @@
         "weeks_in_top10": null
       },
       {
+        "id": "tt37694048",
+        "title": "New Group",
+        "poster": "https://images.justwatch.com/poster/356621526/s718/new-group.jpg",
+        "rank": 4,
+        "type": "movie",
+        "region": "shudder",
+        "url": "https://www.justwatch.com/us/movie/new-group",
+        "description": "Ai is a high school girl who feels suffocated by social pressure, but finds it hard to fight going with the flow. One day, the people in her school inexplicably start to form a human pyramid. The principal and other teachers start to act weird and encourage taking part in it, and the various gymnastic formations start to spread and take over the whole town. Eventually only Ai and Yuu, a transfer student who finds it hard to fit in, are left to rebel against the conformity madness.",
+        "imdb_id": "tt37694048",
+        "weeks_in_top10": null
+      },
+      {
+        "id": "tt35670732",
+        "title": "Penny Lane Is Dead",
+        "poster": "https://images.justwatch.com/poster/355002762/s718/penny-lane-is-dead.jpg",
+        "rank": 5,
+        "type": "movie",
+        "region": "shudder",
+        "url": "https://www.justwatch.com/us/movie/penny-lane-is-dead",
+        "description": "Set in 1986, during a scorching Aussie summer, three best friends' celebration at a beach house turns into a blood-soaked fight for survival when a prank goes horribly wrong.",
+        "imdb_id": "tt35670732",
+        "weeks_in_top10": null
+      },
+      {
+        "id": "tt35050712",
+        "title": "Saccharine",
+        "poster": "https://images.justwatch.com/poster/350189298/s718/saccharine.jpg",
+        "rank": 6,
+        "type": "movie",
+        "region": "shudder",
+        "url": "https://www.justwatch.com/us/movie/saccharine",
+        "description": "After succumbing to an obscure weight-loss craze involving the eating of human ashes, lovelorn medical student Hana finds herself haunted by the ghost of the person she's eating.",
+        "imdb_id": "tt35050712",
+        "weeks_in_top10": null
+      },
+      {
         "id": "tt32639175",
         "title": "Dolly",
         "poster": "https://images.justwatch.com/poster/336096254/s718/dolly.jpg",
-        "rank": 8,
+        "rank": 7,
         "type": "movie",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/movie/dolly",
@@ -828,10 +816,46 @@
         "weeks_in_top10": null
       },
       {
+        "id": "tt29550683",
+        "title": "Whistle",
+        "poster": "https://images.justwatch.com/poster/343656655/s718/whistle-2026.jpg",
+        "rank": 8,
+        "type": "movie",
+        "region": "shudder",
+        "url": "https://www.justwatch.com/us/movie/whistle-2026",
+        "description": "When a misfit group of unwitting high school students stumbles upon a cursed Aztec Death Whistle, they discover that blowing it unleashes a terrifying sound that summons their future deaths to hunt them down.",
+        "imdb_id": "tt29550683",
+        "weeks_in_top10": null
+      },
+      {
+        "id": "tt43739386",
+        "title": "V/H/S/Mixtape",
+        "poster": "https://images.justwatch.com/poster/347850217/s718/v-h-s-mixtape.jpg",
+        "rank": 9,
+        "type": "movie",
+        "region": "shudder",
+        "url": "https://www.justwatch.com/us/movie/v-h-s-mixtape",
+        "description": "The ninth installment of the horror anthology franchise.",
+        "imdb_id": "tt43739386",
+        "weeks_in_top10": null
+      },
+      {
+        "id": "tt14619456",
+        "title": "Faces of Death",
+        "poster": "https://images.justwatch.com/poster/341993057/s718/faces-of-death-2026-1.jpg",
+        "rank": 10,
+        "type": "movie",
+        "region": "shudder",
+        "url": "https://www.justwatch.com/us/movie/faces-of-death-2026-1",
+        "description": "A moderator on an internet video-sharing platform stumbles across a potential snuff film ring hidden in the depths of the site's content.",
+        "imdb_id": "tt14619456",
+        "weeks_in_top10": null
+      },
+      {
         "id": "tt36871027",
         "title": "Mother of Flies",
         "poster": "https://images.justwatch.com/poster/340036700/s718/mother-of-flies.jpg",
-        "rank": 9,
+        "rank": 11,
         "type": "movie",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/movie/mother-of-flies",
@@ -843,36 +867,12 @@
         "id": "tt32358390",
         "title": "The Cycle",
         "poster": "https://images.justwatch.com/poster/353464933/s718/the-cycle-2026-1.jpg",
-        "rank": 10,
+        "rank": 12,
         "type": "movie",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/movie/the-cycle-2026-1",
         "description": "A daughter unravels her father's dark past after his body, missing for 36 years, is found at a horrific crime scene.",
         "imdb_id": "tt32358390",
-        "weeks_in_top10": null
-      },
-      {
-        "id": "tt14619456",
-        "title": "Faces of Death",
-        "poster": "https://images.justwatch.com/poster/341993057/s718/faces-of-death-2026-1.jpg",
-        "rank": 11,
-        "type": "movie",
-        "region": "shudder",
-        "url": "https://www.justwatch.com/us/movie/faces-of-death-2026-1",
-        "description": "A moderator on an internet video-sharing platform stumbles across a potential snuff film ring hidden in the depths of the site's content.",
-        "imdb_id": "tt14619456",
-        "weeks_in_top10": null
-      },
-      {
-        "id": "tt43739386",
-        "title": "V/H/S/Mixtape",
-        "poster": "https://images.justwatch.com/poster/347850217/s718/v-h-s-mixtape.jpg",
-        "rank": 12,
-        "type": "movie",
-        "region": "shudder",
-        "url": "https://www.justwatch.com/us/movie/v-h-s-mixtape",
-        "description": "The ninth installment of the horror anthology franchise.",
-        "imdb_id": "tt43739386",
         "weeks_in_top10": null
       },
       {
@@ -888,22 +888,10 @@
         "weeks_in_top10": null
       },
       {
-        "id": "tm3007395",
-        "title": "Curse of the Ghoul Logs",
-        "poster": "https://images.justwatch.com/poster/355558907/s718/curse-of-the-ghoul-logs.jpg",
-        "rank": 14,
-        "type": "movie",
-        "region": "shudder",
-        "url": "https://www.justwatch.com/us/movie/curse-of-the-ghoul-logs",
-        "description": "Halloween's favorite tradition goes post-apocalyptic with the Hallowarrior filmmakers and their trove of Junk O' Lanterns.",
-        "imdb_id": null,
-        "weeks_in_top10": null
-      },
-      {
         "id": "tt37538172",
         "title": "Bodycam",
         "poster": "https://images.justwatch.com/poster/343077079/s718/bodycam.jpg",
-        "rank": 15,
+        "rank": 14,
         "type": "movie",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/movie/bodycam",
@@ -912,34 +900,10 @@
         "weeks_in_top10": null
       },
       {
-        "id": "tt34967068",
-        "title": "Touch Me",
-        "poster": "https://images.justwatch.com/poster/343792269/s718/touch-me-2026.jpg",
-        "rank": 16,
-        "type": "movie",
-        "region": "shudder",
-        "url": "https://www.justwatch.com/us/movie/touch-me-2026",
-        "description": "Two codependent best friends become addicted to the heroin-like touch of an alien narcissist who may or may not be trying to take over the world.",
-        "imdb_id": "tt34967068",
-        "weeks_in_top10": null
-      },
-      {
-        "id": "tt31474395",
-        "title": "The Voices of Our Mother",
-        "poster": "https://images.justwatch.com/poster/345450682/s718/the-voices-of-our-mother.jpg",
-        "rank": 17,
-        "type": "movie",
-        "region": "shudder",
-        "url": "https://www.justwatch.com/us/movie/the-voices-of-our-mother",
-        "description": "When a family matriarch falls seriously ill, relatives gather and discover their shared ancestral ties bind them in unexpected ways.",
-        "imdb_id": "tt31474395",
-        "weeks_in_top10": null
-      },
-      {
         "id": "tt34735922",
         "title": "Bloody Tennis",
         "poster": "https://images.justwatch.com/poster/355056256/s718/bloody-tennis.jpg",
-        "rank": 18,
+        "rank": 15,
         "type": "movie",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/movie/bloody-tennis",
@@ -948,15 +912,51 @@
         "weeks_in_top10": null
       },
       {
+        "id": "tt31474395",
+        "title": "The Voices of Our Mother",
+        "poster": "https://images.justwatch.com/poster/345450682/s718/the-voices-of-our-mother.jpg",
+        "rank": 16,
+        "type": "movie",
+        "region": "shudder",
+        "url": "https://www.justwatch.com/us/movie/the-voices-of-our-mother",
+        "description": "When a family matriarch falls seriously ill, relatives gather and discover their shared ancestral ties bind them in unexpected ways.",
+        "imdb_id": "tt31474395",
+        "weeks_in_top10": null
+      },
+      {
+        "id": "tm3007395",
+        "title": "Curse of the Ghoul Logs",
+        "poster": "https://images.justwatch.com/poster/355558907/s718/curse-of-the-ghoul-logs.jpg",
+        "rank": 17,
+        "type": "movie",
+        "region": "shudder",
+        "url": "https://www.justwatch.com/us/movie/curse-of-the-ghoul-logs",
+        "description": "Halloween's favorite tradition goes post-apocalyptic with the Hallowarrior filmmakers and their trove of Junk O' Lanterns.",
+        "imdb_id": null,
+        "weeks_in_top10": null
+      },
+      {
         "id": "tt35682658",
         "title": "Infirmary",
         "poster": "https://images.justwatch.com/poster/341949441/s718/infirmary.jpg",
-        "rank": 19,
+        "rank": 18,
         "type": "movie",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/movie/infirmary",
         "description": "A guard vanished on his first night at an old psych hospital in 2023. His bodycam footage shows unexplainable incidents that continue to baffle investigators.",
         "imdb_id": "tt35682658",
+        "weeks_in_top10": null
+      },
+      {
+        "id": "tt34967068",
+        "title": "Touch Me",
+        "poster": "https://images.justwatch.com/poster/343792269/s718/touch-me-2026.jpg",
+        "rank": 19,
+        "type": "movie",
+        "region": "shudder",
+        "url": "https://www.justwatch.com/us/movie/touch-me-2026",
+        "description": "Two codependent best friends become addicted to the heroin-like touch of an alien narcissist who may or may not be trying to take over the world.",
+        "imdb_id": "tt34967068",
         "weeks_in_top10": null
       },
       {
@@ -1070,27 +1070,27 @@
         "weeks_in_top10": null
       },
       {
-        "id": "tt21923908",
-        "title": "The 101 Scariest Horror Movie Moments of All Time",
-        "poster": "https://images.justwatch.com/poster/310232285/s718/the-101-scariest-horror-movie-moments-of-all-time.jpg",
-        "rank": 9,
-        "type": "series",
-        "region": "shudder",
-        "url": "https://www.justwatch.com/us/tv-show/the-101-scariest-horror-movie-moments-of-all-time",
-        "description": "In this Shudder Original series, master filmmakers and genre experts celebrate and dissect the most terrifying moments of the greatest horror films ever made, exploring how these scenes were created and why they burned themselves into the brains of audiences around the world.",
-        "imdb_id": "tt21923908",
-        "weeks_in_top10": null
-      },
-      {
         "id": "tt13639222",
         "title": "Queer for Fear: The History of Queer Horror",
         "poster": "https://images.justwatch.com/poster/300492232/s718/queer-for-fear-the-history-of-queer-horror.jpg",
-        "rank": 10,
+        "rank": 9,
         "type": "series",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/tv-show/queer-for-fear-the-history-of-queer-horror",
         "description": "A documentary telling the story of LGBTQIA+ horror and the relationship between queer audiences and horror, and the queer horror community as a whole.",
         "imdb_id": "tt13639222",
+        "weeks_in_top10": null
+      },
+      {
+        "id": "tt21923908",
+        "title": "The 101 Scariest Horror Movie Moments of All Time",
+        "poster": "https://images.justwatch.com/poster/310232285/s718/the-101-scariest-horror-movie-moments-of-all-time.jpg",
+        "rank": 10,
+        "type": "series",
+        "region": "shudder",
+        "url": "https://www.justwatch.com/us/tv-show/the-101-scariest-horror-movie-moments-of-all-time",
+        "description": "In this Shudder Original series, master filmmakers and genre experts celebrate and dissect the most terrifying moments of the greatest horror films ever made, exploring how these scenes were created and why they burned themselves into the brains of audiences around the world.",
+        "imdb_id": "tt21923908",
         "weeks_in_top10": null
       },
       {
@@ -1190,27 +1190,27 @@
         "weeks_in_top10": null
       },
       {
-        "id": "tt7406320",
-        "title": "Eli Roth's History of Horror",
-        "poster": "https://images.justwatch.com/poster/232927371/s718/eli-roths-history-of-horror.jpg",
-        "rank": 19,
-        "type": "series",
-        "region": "shudder",
-        "url": "https://www.justwatch.com/us/tv-show/eli-roths-history-of-horror",
-        "description": "An in-depth look at the history and pop cultural significance of horror films.",
-        "imdb_id": "tt7406320",
-        "weeks_in_top10": null
-      },
-      {
         "id": "tt9018490",
         "title": "Deadwax",
         "poster": "https://images.justwatch.com/poster/174946429/s718/deadwax.jpg",
-        "rank": 20,
+        "rank": 19,
         "type": "series",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/tv-show/deadwax",
         "description": "Etta Pryce, a vinyl tracker, is hired by a rich collector to hunt a legendary rare record that has driven its owners mad and killed anyone that has dared to play it.",
         "imdb_id": "tt9018490",
+        "weeks_in_top10": null
+      },
+      {
+        "id": "tt2708480",
+        "title": "The Terror",
+        "poster": "https://images.justwatch.com/poster/56620971/s718/the-terror.jpg",
+        "rank": 20,
+        "type": "series",
+        "region": "shudder",
+        "url": "https://www.justwatch.com/us/tv-show/the-terror",
+        "description": "A chilling anthology series featuring stories of people in terrifying situations inspired by true historical events.",
+        "imdb_id": "tt2708480",
         "weeks_in_top10": null
       }
     ]
