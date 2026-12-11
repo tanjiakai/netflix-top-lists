@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T16:31:05+00:00",
+  "updated_at": "2026-12-11T17:46:21+00:00",
   "week": "2026-12-06",
   "catalogs": {
     "malaysia_movies": [
@@ -296,27 +296,27 @@
         "weeks_in_top10": null
       },
       {
-        "id": "tt10229558",
-        "title": "The Dark and the Wicked",
-        "poster": "https://images.justwatch.com/poster/210865175/s718/the-dark-and-the-wicked.jpg",
-        "rank": 5,
-        "type": "movie",
-        "region": "shudder",
-        "url": "https://www.justwatch.com/us/movie/the-dark-and-the-wicked",
-        "description": "On a secluded farm in a nondescript rural town, a man is slowly dying. His family gathers to mourn, and soon a darkness grows, marked by waking nightmares and a growing sense that something evil is taking over the family.",
-        "imdb_id": "tt10229558",
-        "weeks_in_top10": null
-      },
-      {
         "id": "tt0071222",
         "title": "Black Christmas",
         "poster": "https://images.justwatch.com/poster/321442476/s718/black-christmas-1974.jpg",
-        "rank": 6,
+        "rank": 5,
         "type": "movie",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/movie/black-christmas-1974",
         "description": "As the residents of the Pi Kappa Sigma sorority house prepare for the festive season, a stranger begins to harass them with a series of obscene phone calls.",
         "imdb_id": "tt0071222",
+        "weeks_in_top10": null
+      },
+      {
+        "id": "tt10229558",
+        "title": "The Dark and the Wicked",
+        "poster": "https://images.justwatch.com/poster/210865175/s718/the-dark-and-the-wicked.jpg",
+        "rank": 6,
+        "type": "movie",
+        "region": "shudder",
+        "url": "https://www.justwatch.com/us/movie/the-dark-and-the-wicked",
+        "description": "On a secluded farm in a nondescript rural town, a man is slowly dying. His family gathers to mourn, and soon a darkness grows, marked by waking nightmares and a growing sense that something evil is taking over the family.",
+        "imdb_id": "tt10229558",
         "weeks_in_top10": null
       },
       {
@@ -392,15 +392,15 @@
         "weeks_in_top10": null
       },
       {
-        "id": "tt3289956",
-        "title": "The Autopsy of Jane Doe",
-        "poster": "https://images.justwatch.com/poster/27130792/s718/the-autopsy-of-jane-doe.jpg",
+        "id": "tt21307994",
+        "title": "Skinamarink",
+        "poster": "https://images.justwatch.com/poster/301742102/s718/skinamarink.jpg",
         "rank": 13,
         "type": "movie",
         "region": "shudder",
-        "url": "https://www.justwatch.com/us/movie/the-autopsy-of-jane-doe",
-        "description": "Father and son coroners receive a mysterious unidentified corpse with no apparent cause of death. As they attempt to examine the \"Jane Doe,\" they discover increasingly bizarre clues that hold the key to her terrifying secrets.",
-        "imdb_id": "tt3289956",
+        "url": "https://www.justwatch.com/us/movie/skinamarink",
+        "description": "Two children wake up in the middle of the night to find their father is missing, and all the windows and doors in their home have vanished.",
+        "imdb_id": "tt21307994",
         "weeks_in_top10": null
       },
       {
@@ -416,15 +416,15 @@
         "weeks_in_top10": null
       },
       {
-        "id": "tt0077651",
-        "title": "Halloween",
-        "poster": "https://images.justwatch.com/poster/253432919/s718/halloween.jpg",
+        "id": "tt3289956",
+        "title": "The Autopsy of Jane Doe",
+        "poster": "https://images.justwatch.com/poster/27130792/s718/the-autopsy-of-jane-doe.jpg",
         "rank": 15,
         "type": "movie",
         "region": "shudder",
-        "url": "https://www.justwatch.com/us/movie/halloween",
-        "description": "Fifteen years after murdering his sister on Halloween Night 1963, Michael Myers escapes from a mental hospital and returns to the small town of Haddonfield, Illinois to kill again.",
-        "imdb_id": "tt0077651",
+        "url": "https://www.justwatch.com/us/movie/the-autopsy-of-jane-doe",
+        "description": "Father and son coroners receive a mysterious unidentified corpse with no apparent cause of death. As they attempt to examine the \"Jane Doe,\" they discover increasingly bizarre clues that hold the key to her terrifying secrets.",
+        "imdb_id": "tt3289956",
         "weeks_in_top10": null
       },
       {
@@ -440,22 +440,34 @@
         "weeks_in_top10": null
       },
       {
-        "id": "tt33382323",
-        "title": "The Holy Boy",
-        "poster": "https://images.justwatch.com/poster/335909253/s718/the-holy-boy.jpg",
+        "id": "tt4443658",
+        "title": "Better Watch Out",
+        "poster": "https://images.justwatch.com/poster/34041780/s718/better-watch-out.jpg",
         "rank": 17,
         "type": "movie",
         "region": "shudder",
-        "url": "https://www.justwatch.com/us/movie/the-holy-boy",
-        "description": "A PE teacher moves to a isolated mountain village where the people appear to live in unshakeable serenity, but soon stumbles across a disturbing ritual. Once a week, the locals are freed of their pain by a lonely boy born with the power to heal one's soul just by hugging them. Trying to rescue him from this madness, the man unleashes his dark side.",
-        "imdb_id": "tt33382323",
+        "url": "https://www.justwatch.com/us/movie/better-watch-out",
+        "description": "On a quiet suburban street tucked within a 'safe neighborhood', a babysitter must defend a twelve-year-old boy from strangers breaking into the house, only to discover that this is far from a normal home invasion.",
+        "imdb_id": "tt4443658",
+        "weeks_in_top10": null
+      },
+      {
+        "id": "tt0077651",
+        "title": "Halloween",
+        "poster": "https://images.justwatch.com/poster/253432919/s718/halloween.jpg",
+        "rank": 18,
+        "type": "movie",
+        "region": "shudder",
+        "url": "https://www.justwatch.com/us/movie/halloween",
+        "description": "Fifteen years after murdering his sister on Halloween Night 1963, Michael Myers escapes from a mental hospital and returns to the small town of Haddonfield, Illinois to kill again.",
+        "imdb_id": "tt0077651",
         "weeks_in_top10": null
       },
       {
         "id": "tt0200659",
         "title": "Ghostwatch",
         "poster": "https://images.justwatch.com/poster/302149912/s718/ghostwatch.jpg",
-        "rank": 18,
+        "rank": 19,
         "type": "movie",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/movie/ghostwatch",
@@ -467,24 +479,12 @@
         "id": "tt2321549",
         "title": "The Babadook",
         "poster": "https://images.justwatch.com/poster/305408904/s718/the-babadook.jpg",
-        "rank": 19,
+        "rank": 20,
         "type": "movie",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/movie/the-babadook",
         "description": "A grieving single mother and her child fall into a deep well of paranoia when an eerie children's book manifests in their home.",
         "imdb_id": "tt2321549",
-        "weeks_in_top10": null
-      },
-      {
-        "id": "tt12749596",
-        "title": "Host",
-        "poster": "https://images.justwatch.com/poster/197286564/s718/host.jpg",
-        "rank": 20,
-        "type": "movie",
-        "region": "shudder",
-        "url": "https://www.justwatch.com/us/movie/host",
-        "description": "Six friends hire a medium to hold a séance via Zoom during lockdown — but they get far more than they bargained for as things quickly go wrong. When an evil spirit starts invading their homes, they begin to realise they might not survive the night.",
-        "imdb_id": "tt12749596",
         "weeks_in_top10": null
       }
     ],
@@ -768,22 +768,10 @@
         "weeks_in_top10": null
       },
       {
-        "id": "tt33270103",
-        "title": "Honey Bunch",
-        "poster": "https://images.justwatch.com/poster/340729757/s718/honey-bunch.jpg",
-        "rank": 4,
-        "type": "movie",
-        "region": "shudder",
-        "url": "https://www.justwatch.com/us/movie/honey-bunch",
-        "description": "Diana's husband is taking her to an experimental trauma facility deep in the wilderness, but she can't remember why... As her memories begin to creep back in so do some unwelcome sinister truths about her marriage.",
-        "imdb_id": "tt33270103",
-        "weeks_in_top10": null
-      },
-      {
         "id": "tt35670732",
         "title": "Penny Lane Is Dead",
         "poster": "https://images.justwatch.com/poster/355002762/s718/penny-lane-is-dead.jpg",
-        "rank": 5,
+        "rank": 4,
         "type": "movie",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/movie/penny-lane-is-dead",
@@ -792,15 +780,27 @@
         "weeks_in_top10": null
       },
       {
-        "id": "tt35050712",
-        "title": "Saccharine",
-        "poster": "https://images.justwatch.com/poster/350189298/s718/saccharine.jpg",
+        "id": "tt36647890",
+        "title": "The Mortuary Assistant",
+        "poster": "https://images.justwatch.com/poster/339866342/s718/the-mortuary-assistant.jpg",
+        "rank": 5,
+        "type": "movie",
+        "region": "shudder",
+        "url": "https://www.justwatch.com/us/movie/the-mortuary-assistant",
+        "description": "Follows Rebecca Owens, a mortuary science graduate who takes a night job at River Fields Mortuary. What begins as a routine job soon turns sinister as she faces terrifying supernatural forces.",
+        "imdb_id": "tt36647890",
+        "weeks_in_top10": null
+      },
+      {
+        "id": "tt37694048",
+        "title": "New Group",
+        "poster": "https://images.justwatch.com/poster/356621526/s718/new-group.jpg",
         "rank": 6,
         "type": "movie",
         "region": "shudder",
-        "url": "https://www.justwatch.com/us/movie/saccharine",
-        "description": "After succumbing to an obscure weight-loss craze involving the eating of human ashes, lovelorn medical student Hana finds herself haunted by the ghost of the person she's eating.",
-        "imdb_id": "tt35050712",
+        "url": "https://www.justwatch.com/us/movie/new-group",
+        "description": "Ai is a high school girl who feels suffocated by social pressure, but finds it hard to fight going with the flow. One day, the people in her school inexplicably start to form a human pyramid. The principal and other teachers start to act weird and encourage taking part in it, and the various gymnastic formations start to spread and take over the whole town. Eventually only Ai and Yuu, a transfer student who finds it hard to fit in, are left to rebel against the conformity madness.",
+        "imdb_id": "tt37694048",
         "weeks_in_top10": null
       },
       {
@@ -816,15 +816,15 @@
         "weeks_in_top10": null
       },
       {
-        "id": "tt37694048",
-        "title": "New Group",
-        "poster": "https://images.justwatch.com/poster/356621526/s718/new-group.jpg",
+        "id": "tt35050712",
+        "title": "Saccharine",
+        "poster": "https://images.justwatch.com/poster/350189298/s718/saccharine.jpg",
         "rank": 8,
         "type": "movie",
         "region": "shudder",
-        "url": "https://www.justwatch.com/us/movie/new-group",
-        "description": "Ai is a high school girl who feels suffocated by social pressure, but finds it hard to fight going with the flow. One day, the people in her school inexplicably start to form a human pyramid. The principal and other teachers start to act weird and encourage taking part in it, and the various gymnastic formations start to spread and take over the whole town. Eventually only Ai and Yuu, a transfer student who finds it hard to fit in, are left to rebel against the conformity madness.",
-        "imdb_id": "tt37694048",
+        "url": "https://www.justwatch.com/us/movie/saccharine",
+        "description": "After succumbing to an obscure weight-loss craze involving the eating of human ashes, lovelorn medical student Hana finds herself haunted by the ghost of the person she's eating.",
+        "imdb_id": "tt35050712",
         "weeks_in_top10": null
       },
       {
@@ -840,15 +840,15 @@
         "weeks_in_top10": null
       },
       {
-        "id": "tt36647890",
-        "title": "The Mortuary Assistant",
-        "poster": "https://images.justwatch.com/poster/339866342/s718/the-mortuary-assistant.jpg",
+        "id": "tt33270103",
+        "title": "Honey Bunch",
+        "poster": "https://images.justwatch.com/poster/340729757/s718/honey-bunch.jpg",
         "rank": 10,
         "type": "movie",
         "region": "shudder",
-        "url": "https://www.justwatch.com/us/movie/the-mortuary-assistant",
-        "description": "Follows Rebecca Owens, a mortuary science graduate who takes a night job at River Fields Mortuary. What begins as a routine job soon turns sinister as she faces terrifying supernatural forces.",
-        "imdb_id": "tt36647890",
+        "url": "https://www.justwatch.com/us/movie/honey-bunch",
+        "description": "Diana's husband is taking her to an experimental trauma facility deep in the wilderness, but she can't remember why... As her memories begin to creep back in so do some unwelcome sinister truths about her marriage.",
+        "imdb_id": "tt33270103",
         "weeks_in_top10": null
       },
       {
@@ -864,15 +864,15 @@
         "weeks_in_top10": null
       },
       {
-        "id": "tt32358390",
-        "title": "The Cycle",
-        "poster": "https://images.justwatch.com/poster/353464933/s718/the-cycle-2026-1.jpg",
+        "id": "tt43739386",
+        "title": "V/H/S/Mixtape",
+        "poster": "https://images.justwatch.com/poster/347850217/s718/v-h-s-mixtape.jpg",
         "rank": 12,
         "type": "movie",
         "region": "shudder",
-        "url": "https://www.justwatch.com/us/movie/the-cycle-2026-1",
-        "description": "A daughter unravels her father's dark past after his body, missing for 36 years, is found at a horrific crime scene.",
-        "imdb_id": "tt32358390",
+        "url": "https://www.justwatch.com/us/movie/v-h-s-mixtape",
+        "description": "The ninth installment of the horror anthology franchise.",
+        "imdb_id": "tt43739386",
         "weeks_in_top10": null
       },
       {
@@ -888,15 +888,15 @@
         "weeks_in_top10": null
       },
       {
-        "id": "tt43739386",
-        "title": "V/H/S/Mixtape",
-        "poster": "https://images.justwatch.com/poster/347850217/s718/v-h-s-mixtape.jpg",
+        "id": "tt32358390",
+        "title": "The Cycle",
+        "poster": "https://images.justwatch.com/poster/353464933/s718/the-cycle-2026-1.jpg",
         "rank": 14,
         "type": "movie",
         "region": "shudder",
-        "url": "https://www.justwatch.com/us/movie/v-h-s-mixtape",
-        "description": "The ninth installment of the horror anthology franchise.",
-        "imdb_id": "tt43739386",
+        "url": "https://www.justwatch.com/us/movie/the-cycle-2026-1",
+        "description": "A daughter unravels her father's dark past after his body, missing for 36 years, is found at a horrific crime scene.",
+        "imdb_id": "tt32358390",
         "weeks_in_top10": null
       },
       {
@@ -912,46 +912,22 @@
         "weeks_in_top10": null
       },
       {
-        "id": "tt52938201",
-        "title": "Curse of the Ghoul Logs",
-        "poster": "https://images.justwatch.com/poster/355558907/s718/curse-of-the-ghoul-logs.jpg",
+        "id": "tt35682658",
+        "title": "Infirmary",
+        "poster": "https://images.justwatch.com/poster/341949441/s718/infirmary.jpg",
         "rank": 16,
         "type": "movie",
         "region": "shudder",
-        "url": "https://www.justwatch.com/us/movie/curse-of-the-ghoul-logs",
-        "description": "Halloween's favorite tradition goes post-apocalyptic with the Hallowarrior filmmakers and their trove of Junk O' Lanterns.",
-        "imdb_id": "tt52938201",
-        "weeks_in_top10": null
-      },
-      {
-        "id": "tt37538172",
-        "title": "Bodycam",
-        "poster": "https://images.justwatch.com/poster/343077079/s718/bodycam.jpg",
-        "rank": 17,
-        "type": "movie",
-        "region": "shudder",
-        "url": "https://www.justwatch.com/us/movie/bodycam",
-        "description": "A call to a quiet suburban home unleashes unthinkable carnage when two officers mistakenly shoot a man and his infant child, spiraling the tragedy into a fierce, unrelenting fall into the unknown.",
-        "imdb_id": "tt37538172",
-        "weeks_in_top10": null
-      },
-      {
-        "id": "tt31474395",
-        "title": "The Voices of Our Mother",
-        "poster": "https://images.justwatch.com/poster/345450682/s718/the-voices-of-our-mother.jpg",
-        "rank": 18,
-        "type": "movie",
-        "region": "shudder",
-        "url": "https://www.justwatch.com/us/movie/the-voices-of-our-mother",
-        "description": "When a family matriarch falls seriously ill, relatives gather and discover their shared ancestral ties bind them in unexpected ways.",
-        "imdb_id": "tt31474395",
+        "url": "https://www.justwatch.com/us/movie/infirmary",
+        "description": "A guard vanished on his first night at an old psych hospital in 2023. His bodycam footage shows unexplainable incidents that continue to baffle investigators.",
+        "imdb_id": "tt35682658",
         "weeks_in_top10": null
       },
       {
         "id": "tt34967068",
         "title": "Touch Me",
         "poster": "https://images.justwatch.com/poster/343792269/s718/touch-me-2026.jpg",
-        "rank": 19,
+        "rank": 17,
         "type": "movie",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/movie/touch-me-2026",
@@ -960,15 +936,39 @@
         "weeks_in_top10": null
       },
       {
-        "id": "tt34735922",
-        "title": "Bloody Tennis",
-        "poster": "https://images.justwatch.com/poster/355056256/s718/bloody-tennis.jpg",
+        "id": "tt52938201",
+        "title": "Curse of the Ghoul Logs",
+        "poster": "https://images.justwatch.com/poster/355558907/s718/curse-of-the-ghoul-logs.jpg",
+        "rank": 18,
+        "type": "movie",
+        "region": "shudder",
+        "url": "https://www.justwatch.com/us/movie/curse-of-the-ghoul-logs",
+        "description": "Halloween's favorite tradition goes post-apocalyptic with the Hallowarrior filmmakers and their trove of Junk O' Lanterns.",
+        "imdb_id": "tt52938201",
+        "weeks_in_top10": null
+      },
+      {
+        "id": "tt34383465",
+        "title": "Nightborn",
+        "poster": "https://images.justwatch.com/poster/348491054/s718/nightborn.jpg",
+        "rank": 19,
+        "type": "movie",
+        "region": "shudder",
+        "url": "https://www.justwatch.com/us/movie/nightborn",
+        "description": "In Finnish forest, Saga and her husband Jon embark on a new chapter as parents. But Saga's joy is overshadowed by a chilling suspicion about their newborn, unbeknownst to Jon, causing a rift as she alone grapples with the disturbing truth.",
+        "imdb_id": "tt34383465",
+        "weeks_in_top10": null
+      },
+      {
+        "id": "tt37538172",
+        "title": "Bodycam",
+        "poster": "https://images.justwatch.com/poster/343077079/s718/bodycam.jpg",
         "rank": 20,
         "type": "movie",
         "region": "shudder",
-        "url": "https://www.justwatch.com/us/movie/bloody-tennis",
-        "description": "Follows Sophie, who is admitted to an elite tennis academy hidden in the South of Europe, where she must contend with fierce competition and the school's increasingly sinister undercurrents.",
-        "imdb_id": "tt34735922",
+        "url": "https://www.justwatch.com/us/movie/bodycam",
+        "description": "A call to a quiet suburban home unleashes unthinkable carnage when two officers mistakenly shoot a man and his infant child, spiraling the tragedy into a fierce, unrelenting fall into the unknown.",
+        "imdb_id": "tt37538172",
         "weeks_in_top10": null
       }
     ],
@@ -1058,27 +1058,27 @@
         "weeks_in_top10": null
       },
       {
-        "id": "tt21923908",
-        "title": "The 101 Scariest Horror Movie Moments of All Time",
-        "poster": "https://images.justwatch.com/poster/310232285/s718/the-101-scariest-horror-movie-moments-of-all-time.jpg",
-        "rank": 8,
-        "type": "series",
-        "region": "shudder",
-        "url": "https://www.justwatch.com/us/tv-show/the-101-scariest-horror-movie-moments-of-all-time",
-        "description": "In this Shudder Original series, master filmmakers and genre experts celebrate and dissect the most terrifying moments of the greatest horror films ever made, exploring how these scenes were created and why they burned themselves into the brains of audiences around the world.",
-        "imdb_id": "tt21923908",
-        "weeks_in_top10": null
-      },
-      {
         "id": "tt13639222",
         "title": "Queer for Fear: The History of Queer Horror",
         "poster": "https://images.justwatch.com/poster/300492232/s718/queer-for-fear-the-history-of-queer-horror.jpg",
-        "rank": 9,
+        "rank": 8,
         "type": "series",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/tv-show/queer-for-fear-the-history-of-queer-horror",
         "description": "A documentary telling the story of LGBTQIA+ horror and the relationship between queer audiences and horror, and the queer horror community as a whole.",
         "imdb_id": "tt13639222",
+        "weeks_in_top10": null
+      },
+      {
+        "id": "tt21923908",
+        "title": "The 101 Scariest Horror Movie Moments of All Time",
+        "poster": "https://images.justwatch.com/poster/310232285/s718/the-101-scariest-horror-movie-moments-of-all-time.jpg",
+        "rank": 9,
+        "type": "series",
+        "region": "shudder",
+        "url": "https://www.justwatch.com/us/tv-show/the-101-scariest-horror-movie-moments-of-all-time",
+        "description": "In this Shudder Original series, master filmmakers and genre experts celebrate and dissect the most terrifying moments of the greatest horror films ever made, exploring how these scenes were created and why they burned themselves into the brains of audiences around the world.",
+        "imdb_id": "tt21923908",
         "weeks_in_top10": null
       },
       {
@@ -1178,22 +1178,10 @@
         "weeks_in_top10": null
       },
       {
-        "id": "tt9018490",
-        "title": "Deadwax",
-        "poster": "https://images.justwatch.com/poster/174946429/s718/deadwax.jpg",
-        "rank": 18,
-        "type": "series",
-        "region": "shudder",
-        "url": "https://www.justwatch.com/us/tv-show/deadwax",
-        "description": "Etta Pryce, a vinyl tracker, is hired by a rich collector to hunt a legendary rare record that has driven its owners mad and killed anyone that has dared to play it.",
-        "imdb_id": "tt9018490",
-        "weeks_in_top10": null
-      },
-      {
         "id": "tt2708480",
         "title": "The Terror",
         "poster": "https://images.justwatch.com/poster/56620971/s718/the-terror.jpg",
-        "rank": 19,
+        "rank": 18,
         "type": "series",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/tv-show/the-terror",
@@ -1205,12 +1193,24 @@
         "id": "tt7406320",
         "title": "Eli Roth's History of Horror",
         "poster": "https://images.justwatch.com/poster/232927371/s718/eli-roths-history-of-horror.jpg",
-        "rank": 20,
+        "rank": 19,
         "type": "series",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/tv-show/eli-roths-history-of-horror",
         "description": "An in-depth look at the history and pop cultural significance of horror films.",
         "imdb_id": "tt7406320",
+        "weeks_in_top10": null
+      },
+      {
+        "id": "tt9018490",
+        "title": "Deadwax",
+        "poster": "https://images.justwatch.com/poster/174946429/s718/deadwax.jpg",
+        "rank": 20,
+        "type": "series",
+        "region": "shudder",
+        "url": "https://www.justwatch.com/us/tv-show/deadwax",
+        "description": "Etta Pryce, a vinyl tracker, is hired by a rich collector to hunt a legendary rare record that has driven its owners mad and killed anyone that has dared to play it.",
+        "imdb_id": "tt9018490",
         "weeks_in_top10": null
       }
     ]
