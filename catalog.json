@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T16:38:46+00:00",
+  "updated_at": "2026-12-13T15:41:15+00:00",
   "week": "2026-12-06",
   "catalogs": {
     "malaysia_movies": [
@@ -188,7 +188,7 @@
       {
         "id": "tt50366235",
         "title": "Salish's 12 Games of Christmas",
-        "poster": "https://images.justwatch.com/poster/358306569/s718/salishs-12-games-of-christmas.jpg",
+        "poster": "https://images.justwatch.com/poster/359180650/s718/salishs-12-games-of-christmas.jpg",
         "rank": 6,
         "type": "series",
         "region": "malaysia",
@@ -284,27 +284,27 @@
         "weeks_in_top10": null
       },
       {
-        "id": "tt0081505",
-        "title": "The Shining",
-        "poster": "https://images.justwatch.com/poster/320204653/s718/the-shining.jpg",
-        "rank": 4,
-        "type": "movie",
-        "region": "shudder",
-        "url": "https://www.justwatch.com/us/movie/the-shining",
-        "description": "Jack Torrance accepts a caretaker job at the Overlook Hotel, where he, along with his wife Wendy and their son Danny, must live isolated from the rest of the world for the winter. But they aren't prepared for the madness that lurks within.",
-        "imdb_id": "tt0081505",
-        "weeks_in_top10": null
-      },
-      {
         "id": "tt0071222",
         "title": "Black Christmas",
         "poster": "https://images.justwatch.com/poster/321442476/s718/black-christmas-1974.jpg",
-        "rank": 5,
+        "rank": 4,
         "type": "movie",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/movie/black-christmas-1974",
         "description": "As the residents of the Pi Kappa Sigma sorority house prepare for the festive season, a stranger begins to harass them with a series of obscene phone calls.",
         "imdb_id": "tt0071222",
+        "weeks_in_top10": null
+      },
+      {
+        "id": "tt0081505",
+        "title": "The Shining",
+        "poster": "https://images.justwatch.com/poster/320204653/s718/the-shining.jpg",
+        "rank": 5,
+        "type": "movie",
+        "region": "shudder",
+        "url": "https://www.justwatch.com/us/movie/the-shining",
+        "description": "Jack Torrance accepts a caretaker job at the Overlook Hotel, where he, along with his wife Wendy and their son Danny, must live isolated from the rest of the world for the winter. But they aren't prepared for the madness that lurks within.",
+        "imdb_id": "tt0081505",
         "weeks_in_top10": null
       },
       {
@@ -320,10 +320,22 @@
         "weeks_in_top10": null
       },
       {
+        "id": "tt21307994",
+        "title": "Skinamarink",
+        "poster": "https://images.justwatch.com/poster/301742102/s718/skinamarink.jpg",
+        "rank": 7,
+        "type": "movie",
+        "region": "shudder",
+        "url": "https://www.justwatch.com/us/movie/skinamarink",
+        "description": "Two children wake up in the middle of the night to find their father is missing, and all the windows and doors in their home have vanished.",
+        "imdb_id": "tt21307994",
+        "weeks_in_top10": null
+      },
+      {
         "id": "tt0095271",
         "title": "Halloween 4: The Return of Michael Myers",
         "poster": "https://images.justwatch.com/poster/253642214/s718/halloween-4-the-return-of-michael-myers.jpg",
-        "rank": 7,
+        "rank": 8,
         "type": "movie",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/movie/halloween-4-the-return-of-michael-myers",
@@ -335,24 +347,12 @@
         "id": "tt4267026",
         "title": "Hell House LLC",
         "poster": "https://images.justwatch.com/poster/216335321/s718/hell-house-llc.jpg",
-        "rank": 8,
+        "rank": 9,
         "type": "movie",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/movie/hell-house-llc",
         "description": "Five years after an unexplained malfunction causes the death of 15 tour-goers and staff on the opening night of a Halloween haunted house tour, a documentary crew travels back to the scene of the tragedy to find out what really happened.",
         "imdb_id": "tt4267026",
-        "weeks_in_top10": null
-      },
-      {
-        "id": "tt21307994",
-        "title": "Skinamarink",
-        "poster": "https://images.justwatch.com/poster/301742102/s718/skinamarink.jpg",
-        "rank": 9,
-        "type": "movie",
-        "region": "shudder",
-        "url": "https://www.justwatch.com/us/movie/skinamarink",
-        "description": "Two children wake up in the middle of the night to find their father is missing, and all the windows and doors in their home have vanished.",
-        "imdb_id": "tt21307994",
         "weeks_in_top10": null
       },
       {
@@ -368,10 +368,34 @@
         "weeks_in_top10": null
       },
       {
+        "id": "tt39386269",
+        "title": "Unholy Night",
+        "poster": "https://images.justwatch.com/poster/356794493/s718/unholy-night-2026.jpg",
+        "rank": 11,
+        "type": "movie",
+        "region": "shudder",
+        "url": "https://www.justwatch.com/us/movie/unholy-night-2026",
+        "description": "The film centers on Gino, whose traditional Italian family Christmas Eve celebration descends into chaos when his deceased grandmother returns from the dead and embarks on a killing spree.  As more dead relatives begin appearing throughout the neighborhood, Gino must find a way to eliminate the holiday revenants and make it through the family gathering alive.",
+        "imdb_id": "tt39386269",
+        "weeks_in_top10": null
+      },
+      {
+        "id": "tt4443658",
+        "title": "Better Watch Out",
+        "poster": "https://images.justwatch.com/poster/34041780/s718/better-watch-out.jpg",
+        "rank": 12,
+        "type": "movie",
+        "region": "shudder",
+        "url": "https://www.justwatch.com/us/movie/better-watch-out",
+        "description": "On a quiet suburban street tucked within a 'safe neighborhood', a babysitter must defend a twelve-year-old boy from strangers breaking into the house, only to discover that this is far from a normal home invasion.",
+        "imdb_id": "tt4443658",
+        "weeks_in_top10": null
+      },
+      {
         "id": "tt0082933",
         "title": "Possession",
         "poster": "https://images.justwatch.com/poster/346193996/s718/possession-1981.jpg",
-        "rank": 11,
+        "rank": 13,
         "type": "movie",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/movie/possession-1981",
@@ -383,36 +407,12 @@
         "id": "tt3986820",
         "title": "The Endless",
         "poster": "https://images.justwatch.com/poster/63461860/s718/the-endless.jpg",
-        "rank": 12,
+        "rank": 14,
         "type": "movie",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/movie/the-endless",
         "description": "Two brothers return to the cult they fled from years ago to discover that the group's beliefs may be more sane than they once thought.",
         "imdb_id": "tt3986820",
-        "weeks_in_top10": null
-      },
-      {
-        "id": "tt39386269",
-        "title": "Unholy Night",
-        "poster": "https://images.justwatch.com/poster/356794493/s718/unholy-night-2026.jpg",
-        "rank": 13,
-        "type": "movie",
-        "region": "shudder",
-        "url": "https://www.justwatch.com/us/movie/unholy-night-2026",
-        "description": "The film centers on Gino, whose traditional Italian family Christmas Eve celebration descends into chaos when his deceased grandmother returns from the dead and embarks on a killing spree.  As more dead relatives begin appearing throughout the neighborhood, Gino must find a way to eliminate the holiday revenants and make it through the family gathering alive.",
-        "imdb_id": "tt39386269",
-        "weeks_in_top10": null
-      },
-      {
-        "id": "tt0230600",
-        "title": "The Others",
-        "poster": "https://images.justwatch.com/poster/180977891/s718/the-others-2001.jpg",
-        "rank": 14,
-        "type": "movie",
-        "region": "shudder",
-        "url": "https://www.justwatch.com/us/movie/the-others-2001",
-        "description": "Grace is a religious woman who lives in an old house kept dark because her two children, Anne and Nicholas, have a rare sensitivity to light. When the family begins to suspect the house is haunted, Grace fights to protect her children at any cost in the face of strange events and disturbing visions.",
-        "imdb_id": "tt0230600",
         "weeks_in_top10": null
       },
       {
@@ -428,15 +428,15 @@
         "weeks_in_top10": null
       },
       {
-        "id": "tt4443658",
-        "title": "Better Watch Out",
-        "poster": "https://images.justwatch.com/poster/34041780/s718/better-watch-out.jpg",
+        "id": "tt0230600",
+        "title": "The Others",
+        "poster": "https://images.justwatch.com/poster/180977891/s718/the-others-2001.jpg",
         "rank": 16,
         "type": "movie",
         "region": "shudder",
-        "url": "https://www.justwatch.com/us/movie/better-watch-out",
-        "description": "On a quiet suburban street tucked within a 'safe neighborhood', a babysitter must defend a twelve-year-old boy from strangers breaking into the house, only to discover that this is far from a normal home invasion.",
-        "imdb_id": "tt4443658",
+        "url": "https://www.justwatch.com/us/movie/the-others-2001",
+        "description": "Grace is a religious woman who lives in an old house kept dark because her two children, Anne and Nicholas, have a rare sensitivity to light. When the family begins to suspect the house is haunted, Grace fights to protect her children at any cost in the face of strange events and disturbing visions.",
+        "imdb_id": "tt0230600",
         "weeks_in_top10": null
       },
       {
@@ -464,27 +464,27 @@
         "weeks_in_top10": null
       },
       {
-        "id": "tt0454082",
-        "title": "Black Christmas",
-        "poster": "https://images.justwatch.com/poster/313903461/s718/black-christmas.jpg",
-        "rank": 19,
-        "type": "movie",
-        "region": "shudder",
-        "url": "https://www.justwatch.com/us/movie/black-christmas",
-        "description": "As the residents of sorority house Pi Kappa Sigma prepare for the festive season, a stranger begins a series of obscene phone calls with dubious intentions...",
-        "imdb_id": "tt0454082",
-        "weeks_in_top10": null
-      },
-      {
         "id": "tt0200659",
         "title": "Ghostwatch",
         "poster": "https://images.justwatch.com/poster/302149912/s718/ghostwatch.jpg",
-        "rank": 20,
+        "rank": 19,
         "type": "movie",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/movie/ghostwatch",
         "description": "On Halloween 1992, the BBC broadcasts an investigation into the supernatural, hosted by TV chat-show legend Michael Parkinson. Parky (assisted by Mike Smith, Sarah Greene and Craig Charles) and a camera crew attempt to discover the truth behind the most haunted house in Britain. This groundbreaking live television experiment does not go as planned, however.",
         "imdb_id": "tt0200659",
+        "weeks_in_top10": null
+      },
+      {
+        "id": "tt2321549",
+        "title": "The Babadook",
+        "poster": "https://images.justwatch.com/poster/305408904/s718/the-babadook.jpg",
+        "rank": 20,
+        "type": "movie",
+        "region": "shudder",
+        "url": "https://www.justwatch.com/us/movie/the-babadook",
+        "description": "A grieving single mother and her child fall into a deep well of paranoia when an eerie children's book manifests in their home.",
+        "imdb_id": "tt2321549",
         "weeks_in_top10": null
       }
     ],
@@ -744,27 +744,27 @@
         "weeks_in_top10": null
       },
       {
-        "id": "tt39386269",
-        "title": "Unholy Night",
-        "poster": "https://images.justwatch.com/poster/356794493/s718/unholy-night-2026.jpg",
-        "rank": 2,
-        "type": "movie",
-        "region": "shudder",
-        "url": "https://www.justwatch.com/us/movie/unholy-night-2026",
-        "description": "The film centers on Gino, whose traditional Italian family Christmas Eve celebration descends into chaos when his deceased grandmother returns from the dead and embarks on a killing spree.  As more dead relatives begin appearing throughout the neighborhood, Gino must find a way to eliminate the holiday revenants and make it through the family gathering alive.",
-        "imdb_id": "tt39386269",
-        "weeks_in_top10": null
-      },
-      {
         "id": "tt35635906",
         "title": "The House Was Not Hungry Then",
         "poster": "https://images.justwatch.com/poster/327801882/s718/the-house-was-not-hungry-then.jpg",
-        "rank": 3,
+        "rank": 2,
         "type": "movie",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/movie/the-house-was-not-hungry-then",
         "description": "While searching for her estranged father, a young woman breaks into an empty house in the countryside where every visitor disappears. Now she must avoid the man posing as a real estate agent who lures victims inside.",
         "imdb_id": "tt35635906",
+        "weeks_in_top10": null
+      },
+      {
+        "id": "tt39386269",
+        "title": "Unholy Night",
+        "poster": "https://images.justwatch.com/poster/356794493/s718/unholy-night-2026.jpg",
+        "rank": 3,
+        "type": "movie",
+        "region": "shudder",
+        "url": "https://www.justwatch.com/us/movie/unholy-night-2026",
+        "description": "The film centers on Gino, whose traditional Italian family Christmas Eve celebration descends into chaos when his deceased grandmother returns from the dead and embarks on a killing spree.  As more dead relatives begin appearing throughout the neighborhood, Gino must find a way to eliminate the holiday revenants and make it through the family gathering alive.",
+        "imdb_id": "tt39386269",
         "weeks_in_top10": null
       },
       {
@@ -780,15 +780,15 @@
         "weeks_in_top10": null
       },
       {
-        "id": "tt36647890",
-        "title": "The Mortuary Assistant",
-        "poster": "https://images.justwatch.com/poster/339866342/s718/the-mortuary-assistant.jpg",
+        "id": "tt33270103",
+        "title": "Honey Bunch",
+        "poster": "https://images.justwatch.com/poster/340729757/s718/honey-bunch.jpg",
         "rank": 5,
         "type": "movie",
         "region": "shudder",
-        "url": "https://www.justwatch.com/us/movie/the-mortuary-assistant",
-        "description": "Follows Rebecca Owens, a mortuary science graduate who takes a night job at River Fields Mortuary. What begins as a routine job soon turns sinister as she faces terrifying supernatural forces.",
-        "imdb_id": "tt36647890",
+        "url": "https://www.justwatch.com/us/movie/honey-bunch",
+        "description": "Diana's husband is taking her to an experimental trauma facility deep in the wilderness, but she can't remember why... As her memories begin to creep back in so do some unwelcome sinister truths about her marriage.",
+        "imdb_id": "tt33270103",
         "weeks_in_top10": null
       },
       {
@@ -804,22 +804,10 @@
         "weeks_in_top10": null
       },
       {
-        "id": "tt33270103",
-        "title": "Honey Bunch",
-        "poster": "https://images.justwatch.com/poster/340729757/s718/honey-bunch.jpg",
-        "rank": 7,
-        "type": "movie",
-        "region": "shudder",
-        "url": "https://www.justwatch.com/us/movie/honey-bunch",
-        "description": "Diana's husband is taking her to an experimental trauma facility deep in the wilderness, but she can't remember why... As her memories begin to creep back in so do some unwelcome sinister truths about her marriage.",
-        "imdb_id": "tt33270103",
-        "weeks_in_top10": null
-      },
-      {
         "id": "tt37694048",
         "title": "New Group",
         "poster": "https://images.justwatch.com/poster/356621526/s718/new-group.jpg",
-        "rank": 8,
+        "rank": 7,
         "type": "movie",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/movie/new-group",
@@ -828,22 +816,22 @@
         "weeks_in_top10": null
       },
       {
-        "id": "tt35050712",
-        "title": "Saccharine",
-        "poster": "https://images.justwatch.com/poster/350189298/s718/saccharine.jpg",
-        "rank": 9,
+        "id": "tt36647890",
+        "title": "The Mortuary Assistant",
+        "poster": "https://images.justwatch.com/poster/339866342/s718/the-mortuary-assistant.jpg",
+        "rank": 8,
         "type": "movie",
         "region": "shudder",
-        "url": "https://www.justwatch.com/us/movie/saccharine",
-        "description": "After succumbing to an obscure weight-loss craze involving the eating of human ashes, lovelorn medical student Hana finds herself haunted by the ghost of the person she's eating.",
-        "imdb_id": "tt35050712",
+        "url": "https://www.justwatch.com/us/movie/the-mortuary-assistant",
+        "description": "Follows Rebecca Owens, a mortuary science graduate who takes a night job at River Fields Mortuary. What begins as a routine job soon turns sinister as she faces terrifying supernatural forces.",
+        "imdb_id": "tt36647890",
         "weeks_in_top10": null
       },
       {
         "id": "tt29550683",
         "title": "Whistle",
         "poster": "https://images.justwatch.com/poster/343656655/s718/whistle-2026.jpg",
-        "rank": 10,
+        "rank": 9,
         "type": "movie",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/movie/whistle-2026",
@@ -852,27 +840,39 @@
         "weeks_in_top10": null
       },
       {
-        "id": "tt43739386",
-        "title": "V/H/S/Mixtape",
-        "poster": "https://images.justwatch.com/poster/347850217/s718/v-h-s-mixtape.jpg",
-        "rank": 11,
+        "id": "tt35050712",
+        "title": "Saccharine",
+        "poster": "https://images.justwatch.com/poster/350189298/s718/saccharine.jpg",
+        "rank": 10,
         "type": "movie",
         "region": "shudder",
-        "url": "https://www.justwatch.com/us/movie/v-h-s-mixtape",
-        "description": "The ninth installment of the horror anthology franchise.",
-        "imdb_id": "tt43739386",
+        "url": "https://www.justwatch.com/us/movie/saccharine",
+        "description": "After succumbing to an obscure weight-loss craze involving the eating of human ashes, lovelorn medical student Hana finds herself haunted by the ghost of the person she's eating.",
+        "imdb_id": "tt35050712",
         "weeks_in_top10": null
       },
       {
         "id": "tt36871027",
         "title": "Mother of Flies",
         "poster": "https://images.justwatch.com/poster/340036700/s718/mother-of-flies.jpg",
-        "rank": 12,
+        "rank": 11,
         "type": "movie",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/movie/mother-of-flies",
         "description": "When a young woman faces a deadly diagnosis, she seeks dark magic from a witch in the woods - but every cure has costs.",
         "imdb_id": "tt36871027",
+        "weeks_in_top10": null
+      },
+      {
+        "id": "tt43739386",
+        "title": "V/H/S/Mixtape",
+        "poster": "https://images.justwatch.com/poster/347850217/s718/v-h-s-mixtape.jpg",
+        "rank": 12,
+        "type": "movie",
+        "region": "shudder",
+        "url": "https://www.justwatch.com/us/movie/v-h-s-mixtape",
+        "description": "The ninth installment of the horror anthology franchise.",
+        "imdb_id": "tt43739386",
         "weeks_in_top10": null
       },
       {
@@ -900,10 +900,22 @@
         "weeks_in_top10": null
       },
       {
+        "id": "tt52938201",
+        "title": "Curse of the Ghoul Logs",
+        "poster": "https://images.justwatch.com/poster/355558907/s718/curse-of-the-ghoul-logs.jpg",
+        "rank": 15,
+        "type": "movie",
+        "region": "shudder",
+        "url": "https://www.justwatch.com/us/movie/curse-of-the-ghoul-logs",
+        "description": "Halloween's favorite tradition goes post-apocalyptic with the Hallowarrior filmmakers and their trove of Junk O' Lanterns.",
+        "imdb_id": "tt52938201",
+        "weeks_in_top10": null
+      },
+      {
         "id": "tt43712082",
         "title": "2026 Fangoria Chainsaw Awards",
         "poster": "https://images.justwatch.com/poster/355784210/s718/2026-fangoria-chainsaw-awards.jpg",
-        "rank": 15,
+        "rank": 16,
         "type": "movie",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/movie/2026-fangoria-chainsaw-awards",
@@ -915,7 +927,7 @@
         "id": "tt35682658",
         "title": "Infirmary",
         "poster": "https://images.justwatch.com/poster/341949441/s718/infirmary.jpg",
-        "rank": 16,
+        "rank": 17,
         "type": "movie",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/movie/infirmary",
@@ -924,10 +936,22 @@
         "weeks_in_top10": null
       },
       {
+        "id": "tt34967068",
+        "title": "Touch Me",
+        "poster": "https://images.justwatch.com/poster/343792269/s718/touch-me-2026.jpg",
+        "rank": 18,
+        "type": "movie",
+        "region": "shudder",
+        "url": "https://www.justwatch.com/us/movie/touch-me-2026",
+        "description": "Two codependent best friends become addicted to the heroin-like touch of an alien narcissist who may or may not be trying to take over the world.",
+        "imdb_id": "tt34967068",
+        "weeks_in_top10": null
+      },
+      {
         "id": "tt34383465",
         "title": "Nightborn",
         "poster": "https://images.justwatch.com/poster/348491054/s718/nightborn.jpg",
-        "rank": 17,
+        "rank": 19,
         "type": "movie",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/movie/nightborn",
@@ -939,36 +963,12 @@
         "id": "tt37538172",
         "title": "Bodycam",
         "poster": "https://images.justwatch.com/poster/343077079/s718/bodycam.jpg",
-        "rank": 18,
+        "rank": 20,
         "type": "movie",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/movie/bodycam",
         "description": "A call to a quiet suburban home unleashes unthinkable carnage when two officers mistakenly shoot a man and his infant child, spiraling the tragedy into a fierce, unrelenting fall into the unknown.",
         "imdb_id": "tt37538172",
-        "weeks_in_top10": null
-      },
-      {
-        "id": "tt52938201",
-        "title": "Curse of the Ghoul Logs",
-        "poster": "https://images.justwatch.com/poster/355558907/s718/curse-of-the-ghoul-logs.jpg",
-        "rank": 19,
-        "type": "movie",
-        "region": "shudder",
-        "url": "https://www.justwatch.com/us/movie/curse-of-the-ghoul-logs",
-        "description": "Halloween's favorite tradition goes post-apocalyptic with the Hallowarrior filmmakers and their trove of Junk O' Lanterns.",
-        "imdb_id": "tt52938201",
-        "weeks_in_top10": null
-      },
-      {
-        "id": "tt34967068",
-        "title": "Touch Me",
-        "poster": "https://images.justwatch.com/poster/343792269/s718/touch-me-2026.jpg",
-        "rank": 20,
-        "type": "movie",
-        "region": "shudder",
-        "url": "https://www.justwatch.com/us/movie/touch-me-2026",
-        "description": "Two codependent best friends become addicted to the heroin-like touch of an alien narcissist who may or may not be trying to take over the world.",
-        "imdb_id": "tt34967068",
         "weeks_in_top10": null
       }
     ],
@@ -1178,15 +1178,15 @@
         "weeks_in_top10": null
       },
       {
-        "id": "tt9018490",
-        "title": "Deadwax",
-        "poster": "https://images.justwatch.com/poster/174946429/s718/deadwax.jpg",
+        "id": "tt7406320",
+        "title": "Eli Roth's History of Horror",
+        "poster": "https://images.justwatch.com/poster/232927371/s718/eli-roths-history-of-horror.jpg",
         "rank": 18,
         "type": "series",
         "region": "shudder",
-        "url": "https://www.justwatch.com/us/tv-show/deadwax",
-        "description": "Etta Pryce, a vinyl tracker, is hired by a rich collector to hunt a legendary rare record that has driven its owners mad and killed anyone that has dared to play it.",
-        "imdb_id": "tt9018490",
+        "url": "https://www.justwatch.com/us/tv-show/eli-roths-history-of-horror",
+        "description": "An in-depth look at the history and pop cultural significance of horror films.",
+        "imdb_id": "tt7406320",
         "weeks_in_top10": null
       },
       {
@@ -1202,15 +1202,15 @@
         "weeks_in_top10": null
       },
       {
-        "id": "tt7406320",
-        "title": "Eli Roth's History of Horror",
-        "poster": "https://images.justwatch.com/poster/232927371/s718/eli-roths-history-of-horror.jpg",
+        "id": "tt9018490",
+        "title": "Deadwax",
+        "poster": "https://images.justwatch.com/poster/174946429/s718/deadwax.jpg",
         "rank": 20,
         "type": "series",
         "region": "shudder",
-        "url": "https://www.justwatch.com/us/tv-show/eli-roths-history-of-horror",
-        "description": "An in-depth look at the history and pop cultural significance of horror films.",
-        "imdb_id": "tt7406320",
+        "url": "https://www.justwatch.com/us/tv-show/deadwax",
+        "description": "Etta Pryce, a vinyl tracker, is hired by a rich collector to hunt a legendary rare record that has driven its owners mad and killed anyone that has dared to play it.",
+        "imdb_id": "tt9018490",
         "weeks_in_top10": null
       }
     ]
