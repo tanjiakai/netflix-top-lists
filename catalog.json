@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T15:41:15+00:00",
+  "updated_at": "2026-12-14T16:59:05+00:00",
   "week": "2026-12-06",
   "catalogs": {
     "malaysia_movies": [
@@ -308,27 +308,27 @@
         "weeks_in_top10": null
       },
       {
-        "id": "tt10229558",
-        "title": "The Dark and the Wicked",
-        "poster": "https://images.justwatch.com/poster/210865175/s718/the-dark-and-the-wicked.jpg",
-        "rank": 6,
-        "type": "movie",
-        "region": "shudder",
-        "url": "https://www.justwatch.com/us/movie/the-dark-and-the-wicked",
-        "description": "On a secluded farm in a nondescript rural town, a man is slowly dying. His family gathers to mourn, and soon a darkness grows, marked by waking nightmares and a growing sense that something evil is taking over the family.",
-        "imdb_id": "tt10229558",
-        "weeks_in_top10": null
-      },
-      {
         "id": "tt21307994",
         "title": "Skinamarink",
         "poster": "https://images.justwatch.com/poster/301742102/s718/skinamarink.jpg",
-        "rank": 7,
+        "rank": 6,
         "type": "movie",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/movie/skinamarink",
         "description": "Two children wake up in the middle of the night to find their father is missing, and all the windows and doors in their home have vanished.",
         "imdb_id": "tt21307994",
+        "weeks_in_top10": null
+      },
+      {
+        "id": "tt10229558",
+        "title": "The Dark and the Wicked",
+        "poster": "https://images.justwatch.com/poster/210865175/s718/the-dark-and-the-wicked.jpg",
+        "rank": 7,
+        "type": "movie",
+        "region": "shudder",
+        "url": "https://www.justwatch.com/us/movie/the-dark-and-the-wicked",
+        "description": "On a secluded farm in a nondescript rural town, a man is slowly dying. His family gathers to mourn, and soon a darkness grows, marked by waking nightmares and a growing sense that something evil is taking over the family.",
+        "imdb_id": "tt10229558",
         "weeks_in_top10": null
       },
       {
@@ -356,34 +356,10 @@
         "weeks_in_top10": null
       },
       {
-        "id": "tt14966898",
-        "title": "Late Night with the Devil",
-        "poster": "https://images.justwatch.com/poster/312745008/s718/late-night-with-the-devil.jpg",
-        "rank": 10,
-        "type": "movie",
-        "region": "shudder",
-        "url": "https://www.justwatch.com/us/movie/late-night-with-the-devil",
-        "description": "A live broadcast of a late-night talk show in 1977 goes horribly wrong, unleashing evil into the nation's living rooms.",
-        "imdb_id": "tt14966898",
-        "weeks_in_top10": null
-      },
-      {
-        "id": "tt39386269",
-        "title": "Unholy Night",
-        "poster": "https://images.justwatch.com/poster/356794493/s718/unholy-night-2026.jpg",
-        "rank": 11,
-        "type": "movie",
-        "region": "shudder",
-        "url": "https://www.justwatch.com/us/movie/unholy-night-2026",
-        "description": "The film centers on Gino, whose traditional Italian family Christmas Eve celebration descends into chaos when his deceased grandmother returns from the dead and embarks on a killing spree.  As more dead relatives begin appearing throughout the neighborhood, Gino must find a way to eliminate the holiday revenants and make it through the family gathering alive.",
-        "imdb_id": "tt39386269",
-        "weeks_in_top10": null
-      },
-      {
         "id": "tt4443658",
         "title": "Better Watch Out",
         "poster": "https://images.justwatch.com/poster/34041780/s718/better-watch-out.jpg",
-        "rank": 12,
+        "rank": 10,
         "type": "movie",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/movie/better-watch-out",
@@ -392,10 +368,22 @@
         "weeks_in_top10": null
       },
       {
+        "id": "tt14966898",
+        "title": "Late Night with the Devil",
+        "poster": "https://images.justwatch.com/poster/312745008/s718/late-night-with-the-devil.jpg",
+        "rank": 11,
+        "type": "movie",
+        "region": "shudder",
+        "url": "https://www.justwatch.com/us/movie/late-night-with-the-devil",
+        "description": "A live broadcast of a late-night talk show in 1977 goes horribly wrong, unleashing evil into the nation's living rooms.",
+        "imdb_id": "tt14966898",
+        "weeks_in_top10": null
+      },
+      {
         "id": "tt0082933",
         "title": "Possession",
         "poster": "https://images.justwatch.com/poster/346193996/s718/possession-1981.jpg",
-        "rank": 13,
+        "rank": 12,
         "type": "movie",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/movie/possession-1981",
@@ -407,7 +395,7 @@
         "id": "tt3986820",
         "title": "The Endless",
         "poster": "https://images.justwatch.com/poster/63461860/s718/the-endless.jpg",
-        "rank": 14,
+        "rank": 13,
         "type": "movie",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/movie/the-endless",
@@ -419,7 +407,7 @@
         "id": "tt37671737",
         "title": "Buffet Infinity",
         "poster": "https://images.justwatch.com/poster/344639065/s718/buffet-infinity.jpg",
-        "rank": 15,
+        "rank": 14,
         "type": "movie",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/movie/buffet-infinity",
@@ -428,27 +416,39 @@
         "weeks_in_top10": null
       },
       {
+        "id": "tt39386269",
+        "title": "Unholy Night",
+        "poster": "https://images.justwatch.com/poster/356794493/s718/unholy-night-2026.jpg",
+        "rank": 15,
+        "type": "movie",
+        "region": "shudder",
+        "url": "https://www.justwatch.com/us/movie/unholy-night-2026",
+        "description": "The film centers on Gino, whose traditional Italian family Christmas Eve celebration descends into chaos when his deceased grandmother returns from the dead and embarks on a killing spree.  As more dead relatives begin appearing throughout the neighborhood, Gino must find a way to eliminate the holiday revenants and make it through the family gathering alive.",
+        "imdb_id": "tt39386269",
+        "weeks_in_top10": null
+      },
+      {
+        "id": "tt0454082",
+        "title": "Black Christmas",
+        "poster": "https://images.justwatch.com/poster/313903461/s718/black-christmas.jpg",
+        "rank": 16,
+        "type": "movie",
+        "region": "shudder",
+        "url": "https://www.justwatch.com/us/movie/black-christmas",
+        "description": "As the residents of sorority house Pi Kappa Sigma prepare for the festive season, a stranger begins a series of obscene phone calls with dubious intentions...",
+        "imdb_id": "tt0454082",
+        "weeks_in_top10": null
+      },
+      {
         "id": "tt0230600",
         "title": "The Others",
         "poster": "https://images.justwatch.com/poster/180977891/s718/the-others-2001.jpg",
-        "rank": 16,
+        "rank": 17,
         "type": "movie",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/movie/the-others-2001",
         "description": "Grace is a religious woman who lives in an old house kept dark because her two children, Anne and Nicholas, have a rare sensitivity to light. When the family begins to suspect the house is haunted, Grace fights to protect her children at any cost in the face of strange events and disturbing visions.",
         "imdb_id": "tt0230600",
-        "weeks_in_top10": null
-      },
-      {
-        "id": "tt3289956",
-        "title": "The Autopsy of Jane Doe",
-        "poster": "https://images.justwatch.com/poster/27130792/s718/the-autopsy-of-jane-doe.jpg",
-        "rank": 17,
-        "type": "movie",
-        "region": "shudder",
-        "url": "https://www.justwatch.com/us/movie/the-autopsy-of-jane-doe",
-        "description": "Father and son coroners receive a mysterious unidentified corpse with no apparent cause of death. As they attempt to examine the \"Jane Doe,\" they discover increasingly bizarre clues that hold the key to her terrifying secrets.",
-        "imdb_id": "tt3289956",
         "weeks_in_top10": null
       },
       {
@@ -464,27 +464,27 @@
         "weeks_in_top10": null
       },
       {
+        "id": "tt3289956",
+        "title": "The Autopsy of Jane Doe",
+        "poster": "https://images.justwatch.com/poster/27130792/s718/the-autopsy-of-jane-doe.jpg",
+        "rank": 19,
+        "type": "movie",
+        "region": "shudder",
+        "url": "https://www.justwatch.com/us/movie/the-autopsy-of-jane-doe",
+        "description": "Father and son coroners receive a mysterious unidentified corpse with no apparent cause of death. As they attempt to examine the \"Jane Doe,\" they discover increasingly bizarre clues that hold the key to her terrifying secrets.",
+        "imdb_id": "tt3289956",
+        "weeks_in_top10": null
+      },
+      {
         "id": "tt0200659",
         "title": "Ghostwatch",
         "poster": "https://images.justwatch.com/poster/302149912/s718/ghostwatch.jpg",
-        "rank": 19,
+        "rank": 20,
         "type": "movie",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/movie/ghostwatch",
         "description": "On Halloween 1992, the BBC broadcasts an investigation into the supernatural, hosted by TV chat-show legend Michael Parkinson. Parky (assisted by Mike Smith, Sarah Greene and Craig Charles) and a camera crew attempt to discover the truth behind the most haunted house in Britain. This groundbreaking live television experiment does not go as planned, however.",
         "imdb_id": "tt0200659",
-        "weeks_in_top10": null
-      },
-      {
-        "id": "tt2321549",
-        "title": "The Babadook",
-        "poster": "https://images.justwatch.com/poster/305408904/s718/the-babadook.jpg",
-        "rank": 20,
-        "type": "movie",
-        "region": "shudder",
-        "url": "https://www.justwatch.com/us/movie/the-babadook",
-        "description": "A grieving single mother and her child fall into a deep well of paranoia when an eerie children's book manifests in their home.",
-        "imdb_id": "tt2321549",
         "weeks_in_top10": null
       }
     ],
@@ -610,7 +610,7 @@
         "weeks_in_top10": null
       },
       {
-        "id": "tt8284230",
+        "id": "tt8865058",
         "title": "The Last Drive-In with Joe Bob Briggs",
         "poster": "https://images.justwatch.com/poster/321648932/s718/the-last-drive-in-with-joe-bob-briggs.jpg",
         "rank": 11,
@@ -618,7 +618,7 @@
         "region": "shudder",
         "url": "https://www.justwatch.com/us/tv-show/the-last-drive-in-with-joe-bob-briggs",
         "description": "Joe Bob Briggs watches and provides behind-the-scenes information on an eclectic pairing of films, running the gamut from horror classics to obscurities and international cult favorites.",
-        "imdb_id": "tt8284230",
+        "imdb_id": "tt8865058",
         "weeks_in_top10": null
       },
       {
@@ -768,27 +768,27 @@
         "weeks_in_top10": null
       },
       {
-        "id": "tt32639175",
-        "title": "Dolly",
-        "poster": "https://images.justwatch.com/poster/336096254/s718/dolly.jpg",
-        "rank": 4,
-        "type": "movie",
-        "region": "shudder",
-        "url": "https://www.justwatch.com/us/movie/dolly",
-        "description": "Young Macy is abducted by a deranged, monstrous figure who wants to raise her as its child.",
-        "imdb_id": "tt32639175",
-        "weeks_in_top10": null
-      },
-      {
         "id": "tt33270103",
         "title": "Honey Bunch",
         "poster": "https://images.justwatch.com/poster/340729757/s718/honey-bunch.jpg",
-        "rank": 5,
+        "rank": 4,
         "type": "movie",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/movie/honey-bunch",
         "description": "Diana's husband is taking her to an experimental trauma facility deep in the wilderness, but she can't remember why... As her memories begin to creep back in so do some unwelcome sinister truths about her marriage.",
         "imdb_id": "tt33270103",
+        "weeks_in_top10": null
+      },
+      {
+        "id": "tt37694048",
+        "title": "New Group",
+        "poster": "https://images.justwatch.com/poster/356621526/s718/new-group.jpg",
+        "rank": 5,
+        "type": "movie",
+        "region": "shudder",
+        "url": "https://www.justwatch.com/us/movie/new-group",
+        "description": "Ai is a high school girl who feels suffocated by social pressure, but finds it hard to fight going with the flow. One day, the people in her school inexplicably start to form a human pyramid. The principal and other teachers start to act weird and encourage taking part in it, and the various gymnastic formations start to spread and take over the whole town. Eventually only Ai and Yuu, a transfer student who finds it hard to fit in, are left to rebel against the conformity madness.",
+        "imdb_id": "tt37694048",
         "weeks_in_top10": null
       },
       {
@@ -804,15 +804,15 @@
         "weeks_in_top10": null
       },
       {
-        "id": "tt37694048",
-        "title": "New Group",
-        "poster": "https://images.justwatch.com/poster/356621526/s718/new-group.jpg",
+        "id": "tt32639175",
+        "title": "Dolly",
+        "poster": "https://images.justwatch.com/poster/336096254/s718/dolly.jpg",
         "rank": 7,
         "type": "movie",
         "region": "shudder",
-        "url": "https://www.justwatch.com/us/movie/new-group",
-        "description": "Ai is a high school girl who feels suffocated by social pressure, but finds it hard to fight going with the flow. One day, the people in her school inexplicably start to form a human pyramid. The principal and other teachers start to act weird and encourage taking part in it, and the various gymnastic formations start to spread and take over the whole town. Eventually only Ai and Yuu, a transfer student who finds it hard to fit in, are left to rebel against the conformity madness.",
-        "imdb_id": "tt37694048",
+        "url": "https://www.justwatch.com/us/movie/dolly",
+        "description": "Young Macy is abducted by a deranged, monstrous figure who wants to raise her as its child.",
+        "imdb_id": "tt32639175",
         "weeks_in_top10": null
       },
       {
@@ -828,27 +828,27 @@
         "weeks_in_top10": null
       },
       {
-        "id": "tt29550683",
-        "title": "Whistle",
-        "poster": "https://images.justwatch.com/poster/343656655/s718/whistle-2026.jpg",
-        "rank": 9,
-        "type": "movie",
-        "region": "shudder",
-        "url": "https://www.justwatch.com/us/movie/whistle-2026",
-        "description": "When a misfit group of unwitting high school students stumbles upon a cursed Aztec Death Whistle, they discover that blowing it unleashes a terrifying sound that summons their future deaths to hunt them down.",
-        "imdb_id": "tt29550683",
-        "weeks_in_top10": null
-      },
-      {
         "id": "tt35050712",
         "title": "Saccharine",
         "poster": "https://images.justwatch.com/poster/350189298/s718/saccharine.jpg",
-        "rank": 10,
+        "rank": 9,
         "type": "movie",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/movie/saccharine",
         "description": "After succumbing to an obscure weight-loss craze involving the eating of human ashes, lovelorn medical student Hana finds herself haunted by the ghost of the person she's eating.",
         "imdb_id": "tt35050712",
+        "weeks_in_top10": null
+      },
+      {
+        "id": "tt29550683",
+        "title": "Whistle",
+        "poster": "https://images.justwatch.com/poster/343656655/s718/whistle-2026.jpg",
+        "rank": 10,
+        "type": "movie",
+        "region": "shudder",
+        "url": "https://www.justwatch.com/us/movie/whistle-2026",
+        "description": "When a misfit group of unwitting high school students stumbles upon a cursed Aztec Death Whistle, they discover that blowing it unleashes a terrifying sound that summons their future deaths to hunt them down.",
+        "imdb_id": "tt29550683",
         "weeks_in_top10": null
       },
       {
@@ -876,22 +876,10 @@
         "weeks_in_top10": null
       },
       {
-        "id": "tt14619456",
-        "title": "Faces of Death",
-        "poster": "https://images.justwatch.com/poster/341993057/s718/faces-of-death-2026-1.jpg",
-        "rank": 13,
-        "type": "movie",
-        "region": "shudder",
-        "url": "https://www.justwatch.com/us/movie/faces-of-death-2026-1",
-        "description": "A moderator on an internet video-sharing platform stumbles across a potential snuff film ring hidden in the depths of the site's content.",
-        "imdb_id": "tt14619456",
-        "weeks_in_top10": null
-      },
-      {
         "id": "tt32358390",
         "title": "The Cycle",
         "poster": "https://images.justwatch.com/poster/353464933/s718/the-cycle-2026-1.jpg",
-        "rank": 14,
+        "rank": 13,
         "type": "movie",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/movie/the-cycle-2026-1",
@@ -900,22 +888,22 @@
         "weeks_in_top10": null
       },
       {
-        "id": "tt52938201",
-        "title": "Curse of the Ghoul Logs",
-        "poster": "https://images.justwatch.com/poster/355558907/s718/curse-of-the-ghoul-logs.jpg",
-        "rank": 15,
+        "id": "tt14619456",
+        "title": "Faces of Death",
+        "poster": "https://images.justwatch.com/poster/341993057/s718/faces-of-death-2026-1.jpg",
+        "rank": 14,
         "type": "movie",
         "region": "shudder",
-        "url": "https://www.justwatch.com/us/movie/curse-of-the-ghoul-logs",
-        "description": "Halloween's favorite tradition goes post-apocalyptic with the Hallowarrior filmmakers and their trove of Junk O' Lanterns.",
-        "imdb_id": "tt52938201",
+        "url": "https://www.justwatch.com/us/movie/faces-of-death-2026-1",
+        "description": "A moderator on an internet video-sharing platform stumbles across a potential snuff film ring hidden in the depths of the site's content.",
+        "imdb_id": "tt14619456",
         "weeks_in_top10": null
       },
       {
         "id": "tt43712082",
         "title": "2026 Fangoria Chainsaw Awards",
         "poster": "https://images.justwatch.com/poster/355784210/s718/2026-fangoria-chainsaw-awards.jpg",
-        "rank": 16,
+        "rank": 15,
         "type": "movie",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/movie/2026-fangoria-chainsaw-awards",
@@ -924,39 +912,51 @@
         "weeks_in_top10": null
       },
       {
+        "id": "tt34735922",
+        "title": "Bloody Tennis",
+        "poster": "https://images.justwatch.com/poster/355056256/s718/bloody-tennis.jpg",
+        "rank": 16,
+        "type": "movie",
+        "region": "shudder",
+        "url": "https://www.justwatch.com/us/movie/bloody-tennis",
+        "description": "Follows Sophie, who is admitted to an elite tennis academy hidden in the South of Europe, where she must contend with fierce competition and the school's increasingly sinister undercurrents.",
+        "imdb_id": "tt34735922",
+        "weeks_in_top10": null
+      },
+      {
+        "id": "tt52938201",
+        "title": "Curse of the Ghoul Logs",
+        "poster": "https://images.justwatch.com/poster/355558907/s718/curse-of-the-ghoul-logs.jpg",
+        "rank": 17,
+        "type": "movie",
+        "region": "shudder",
+        "url": "https://www.justwatch.com/us/movie/curse-of-the-ghoul-logs",
+        "description": "Halloween's favorite tradition goes post-apocalyptic with the Hallowarrior filmmakers and their trove of Junk O' Lanterns.",
+        "imdb_id": "tt52938201",
+        "weeks_in_top10": null
+      },
+      {
+        "id": "tt31474395",
+        "title": "The Voices of Our Mother",
+        "poster": "https://images.justwatch.com/poster/345450682/s718/the-voices-of-our-mother.jpg",
+        "rank": 18,
+        "type": "movie",
+        "region": "shudder",
+        "url": "https://www.justwatch.com/us/movie/the-voices-of-our-mother",
+        "description": "When a family matriarch falls seriously ill, relatives gather and discover their shared ancestral ties bind them in unexpected ways.",
+        "imdb_id": "tt31474395",
+        "weeks_in_top10": null
+      },
+      {
         "id": "tt35682658",
         "title": "Infirmary",
         "poster": "https://images.justwatch.com/poster/341949441/s718/infirmary.jpg",
-        "rank": 17,
+        "rank": 19,
         "type": "movie",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/movie/infirmary",
         "description": "A guard vanished on his first night at an old psych hospital in 2023. His bodycam footage shows unexplainable incidents that continue to baffle investigators.",
         "imdb_id": "tt35682658",
-        "weeks_in_top10": null
-      },
-      {
-        "id": "tt34967068",
-        "title": "Touch Me",
-        "poster": "https://images.justwatch.com/poster/343792269/s718/touch-me-2026.jpg",
-        "rank": 18,
-        "type": "movie",
-        "region": "shudder",
-        "url": "https://www.justwatch.com/us/movie/touch-me-2026",
-        "description": "Two codependent best friends become addicted to the heroin-like touch of an alien narcissist who may or may not be trying to take over the world.",
-        "imdb_id": "tt34967068",
-        "weeks_in_top10": null
-      },
-      {
-        "id": "tt34383465",
-        "title": "Nightborn",
-        "poster": "https://images.justwatch.com/poster/348491054/s718/nightborn.jpg",
-        "rank": 19,
-        "type": "movie",
-        "region": "shudder",
-        "url": "https://www.justwatch.com/us/movie/nightborn",
-        "description": "In Finnish forest, Saga and her husband Jon embark on a new chapter as parents. But Saga's joy is overshadowed by a chilling suspicion about their newborn, unbeknownst to Jon, causing a rift as she alone grapples with the disturbing truth.",
-        "imdb_id": "tt34383465",
         "weeks_in_top10": null
       },
       {
@@ -1058,27 +1058,27 @@
         "weeks_in_top10": null
       },
       {
-        "id": "tt21923908",
-        "title": "The 101 Scariest Horror Movie Moments of All Time",
-        "poster": "https://images.justwatch.com/poster/310232285/s718/the-101-scariest-horror-movie-moments-of-all-time.jpg",
-        "rank": 8,
-        "type": "series",
-        "region": "shudder",
-        "url": "https://www.justwatch.com/us/tv-show/the-101-scariest-horror-movie-moments-of-all-time",
-        "description": "In this Shudder Original series, master filmmakers and genre experts celebrate and dissect the most terrifying moments of the greatest horror films ever made, exploring how these scenes were created and why they burned themselves into the brains of audiences around the world.",
-        "imdb_id": "tt21923908",
-        "weeks_in_top10": null
-      },
-      {
         "id": "tt13639222",
         "title": "Queer for Fear: The History of Queer Horror",
         "poster": "https://images.justwatch.com/poster/300492232/s718/queer-for-fear-the-history-of-queer-horror.jpg",
-        "rank": 9,
+        "rank": 8,
         "type": "series",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/tv-show/queer-for-fear-the-history-of-queer-horror",
         "description": "A documentary telling the story of LGBTQIA+ horror and the relationship between queer audiences and horror, and the queer horror community as a whole.",
         "imdb_id": "tt13639222",
+        "weeks_in_top10": null
+      },
+      {
+        "id": "tt21923908",
+        "title": "The 101 Scariest Horror Movie Moments of All Time",
+        "poster": "https://images.justwatch.com/poster/310232285/s718/the-101-scariest-horror-movie-moments-of-all-time.jpg",
+        "rank": 9,
+        "type": "series",
+        "region": "shudder",
+        "url": "https://www.justwatch.com/us/tv-show/the-101-scariest-horror-movie-moments-of-all-time",
+        "description": "In this Shudder Original series, master filmmakers and genre experts celebrate and dissect the most terrifying moments of the greatest horror films ever made, exploring how these scenes were created and why they burned themselves into the brains of audiences around the world.",
+        "imdb_id": "tt21923908",
         "weeks_in_top10": null
       },
       {
@@ -1166,7 +1166,7 @@
         "weeks_in_top10": null
       },
       {
-        "id": "tt8284230",
+        "id": "tt8865058",
         "title": "The Last Drive-In with Joe Bob Briggs",
         "poster": "https://images.justwatch.com/poster/321648932/s718/the-last-drive-in-with-joe-bob-briggs.jpg",
         "rank": 17,
@@ -1174,14 +1174,26 @@
         "region": "shudder",
         "url": "https://www.justwatch.com/us/tv-show/the-last-drive-in-with-joe-bob-briggs",
         "description": "Joe Bob Briggs watches and provides behind-the-scenes information on an eclectic pairing of films, running the gamut from horror classics to obscurities and international cult favorites.",
-        "imdb_id": "tt8284230",
+        "imdb_id": "tt8865058",
+        "weeks_in_top10": null
+      },
+      {
+        "id": "tt9018490",
+        "title": "Deadwax",
+        "poster": "https://images.justwatch.com/poster/174946429/s718/deadwax.jpg",
+        "rank": 18,
+        "type": "series",
+        "region": "shudder",
+        "url": "https://www.justwatch.com/us/tv-show/deadwax",
+        "description": "Etta Pryce, a vinyl tracker, is hired by a rich collector to hunt a legendary rare record that has driven its owners mad and killed anyone that has dared to play it.",
+        "imdb_id": "tt9018490",
         "weeks_in_top10": null
       },
       {
         "id": "tt7406320",
         "title": "Eli Roth's History of Horror",
         "poster": "https://images.justwatch.com/poster/232927371/s718/eli-roths-history-of-horror.jpg",
-        "rank": 18,
+        "rank": 19,
         "type": "series",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/tv-show/eli-roths-history-of-horror",
@@ -1193,24 +1205,12 @@
         "id": "tt2708480",
         "title": "The Terror",
         "poster": "https://images.justwatch.com/poster/56620971/s718/the-terror.jpg",
-        "rank": 19,
+        "rank": 20,
         "type": "series",
         "region": "shudder",
         "url": "https://www.justwatch.com/us/tv-show/the-terror",
         "description": "A chilling anthology series featuring stories of people in terrifying situations inspired by true historical events.",
         "imdb_id": "tt2708480",
-        "weeks_in_top10": null
-      },
-      {
-        "id": "tt9018490",
-        "title": "Deadwax",
-        "poster": "https://images.justwatch.com/poster/174946429/s718/deadwax.jpg",
-        "rank": 20,
-        "type": "series",
-        "region": "shudder",
-        "url": "https://www.justwatch.com/us/tv-show/deadwax",
-        "description": "Etta Pryce, a vinyl tracker, is hired by a rich collector to hunt a legendary rare record that has driven its owners mad and killed anyone that has dared to play it.",
-        "imdb_id": "tt9018490",
         "weeks_in_top10": null
       }
     ]
