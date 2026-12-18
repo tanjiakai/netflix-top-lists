@@ -11,6 +11,7 @@ import os
 
 import requests
 
+from .http import session
 from .resolver import normalize, similarity, FUZZY_THRESHOLD
 
 logger = logging.getLogger(__name__)
@@ -34,7 +35,7 @@ def search_poster(title: str, media_type: str) -> str:
         return ""
 
     try:
-        response = requests.get(
+        response = session.get(
             f"{API_URL}/{SEARCH_PATHS[media_type]}",
             params={"api_key": key, "query": title, "include_adult": "false"},
             timeout=TIMEOUT,

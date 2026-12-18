@@ -11,6 +11,7 @@ import logging
 
 import requests
 
+from .http import session
 from .models import ScrapedItem
 from .resolver import HEADERS, poster_url
 
@@ -74,7 +75,7 @@ def _query(sort: str, object_type: str, limit: int) -> list[dict]:
         }
     }
     try:
-        response = requests.post(
+        response = session.post(
             GRAPHQL_URL, json=payload, timeout=30, headers=HEADERS
         )
         response.raise_for_status()

@@ -15,7 +15,7 @@ class FakeResponse:
 def stub_results(monkeypatch, results, key="testkey"):
     monkeypatch.setenv("TMDB_API_KEY", key)
     monkeypatch.setattr(
-        tmdb.requests, "get", lambda *a, **k: FakeResponse({"results": results})
+        tmdb.session, "get", lambda *a, **k: FakeResponse({"results": results})
     )
 
 
@@ -25,14 +25,14 @@ def test_returns_nothing_without_an_api_key(monkeypatch):
     def fail(*a, **k):
         raise AssertionError("must not call TMDB without a key")
 
-    monkeypatch.setattr(tmdb.requests, "get", fail)
+    monkeypatch.setattr(tmdb.session, "get", fail)
     assert tmdb.search_poster("Anything", "movie") == ""
 
 
 def test_blank_api_key_is_treated_as_absent(monkeypatch):
     monkeypatch.setenv("TMDB_API_KEY", "   ")
     monkeypatch.setattr(
-        tmdb.requests, "get", lambda *a, **k: (_ for _ in ()).throw(AssertionError())
+        tmdb.session, "get", lambda *a, **k: (_ for _ in ()).throw(AssertionError())
     )
     assert tmdb.search_poster("Anything", "movie") == ""
 
@@ -82,5 +82,5 @@ def test_request_failure_returns_empty(monkeypatch):
     def boom(*a, **k):
         raise tmdb.requests.RequestException("down")
 
-    monkeypatch.setattr(tmdb.requests, "get", boom)
+    monkeypatch.setattr(tmdb.session, "get", boom)
     assert tmdb.search_poster("A Film", "movie") == ""

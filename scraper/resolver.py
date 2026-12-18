@@ -13,6 +13,8 @@ from difflib import SequenceMatcher
 
 import requests
 
+from .http import session
+
 logger = logging.getLogger(__name__)
 
 CINEMETA_URL = "https://v3-cinemeta.strem.io"
@@ -87,7 +89,7 @@ def _justwatch(title: str, media_type: str, country: str):
         },
     }
     try:
-        response = requests.post(
+        response = session.post(
             JUSTWATCH_URL, json=payload, timeout=TIMEOUT, headers=HEADERS
         )
         response.raise_for_status()
@@ -115,7 +117,7 @@ def similarity(a: str, b: str) -> float:
 def _cinemeta_search(title: str, media_type: str) -> list[dict]:
     url = f"{CINEMETA_URL}/catalog/{media_type}/top/search={urllib.parse.quote(title)}.json"
     try:
-        response = requests.get(url, timeout=TIMEOUT, headers=HEADERS)
+        response = session.get(url, timeout=TIMEOUT, headers=HEADERS)
         response.raise_for_status()
         return response.json().get("metas") or []
     except (requests.RequestException, ValueError) as exc:

@@ -1,11 +1,17 @@
 """Netflix's official Top 10 data, published as a TSV at top10.netflix.com."""
 
 import logging
+import time
+
 import requests
+
+from .http import session
 
 logger = logging.getLogger(__name__)
 
 TSV_URL = "https://top10.netflix.com/data/all-weeks-countries.tsv"
+DOWNLOAD_ATTEMPTS = 3
+RETRY_DELAY = 10
 
 # country_name, country_iso2, week, category, weekly_rank, show_title,
 # season_title, cumulative_weeks_in_top_10
@@ -65,12 +71,28 @@ def parse_rows(lines, country_iso2: str) -> tuple[str, dict[str, list[dict]]]:
     return latest_week, by_type
 
 
-def fetch_top10(country_iso2: str) -> tuple[str, dict[str, list[dict]]]:
-    with requests.get(TSV_URL, timeout=180, stream=True) as response:
+def _download(country_iso2: str) -> tuple[str, dict[str, list[dict]]]:
+    with session.get(TSV_URL, timeout=180, stream=True) as response:
         response.raise_for_status()
         response.encoding = "utf-8"
-        week, by_type = parse_rows(
-            response.iter_lines(decode_unicode=True), country_iso2
-        )
+        return parse_rows(response.iter_lines(decode_unicode=True), country_iso2)
+
+
+def fetch_top10(country_iso2: str) -> tuple[str, dict[str, list[dict]]]:
+    # The session retries failed connections and error statuses, but not a
+    # connection dropped partway through this 30MB+ file, so the whole
+    # download is repeated for that.
+    for attempt in range(1, DOWNLOAD_ATTEMPTS + 1):
+        try:
+            week, by_type = _download(country_iso2)
+            break
+        except requests.RequestException as exc:
+            if attempt == DOWNLOAD_ATTEMPTS:
+                raise
+            logger.warning(
+                "Top 10 download failed (attempt %d of %d), retrying: %s",
+                attempt, DOWNLOAD_ATTEMPTS, exc,
+            )
+            time.sleep(RETRY_DELAY * attempt)
     logger.info("Netflix week %s: %s", week, {k: len(v) for k, v in by_type.items()})
     return week, by_type

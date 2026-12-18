@@ -62,7 +62,7 @@ def test_graphql_errors_raise(monkeypatch):
         def json(self):
             return {"errors": [{"message": "boom"}]}
 
-    monkeypatch.setattr(shudder.requests, "post", lambda *a, **k: FakeResponse())
+    monkeypatch.setattr(shudder.session, "post", lambda *a, **k: FakeResponse())
     with pytest.raises(shudder.ShudderError):
         shudder._query("popular", "movie", 20)
 
@@ -75,7 +75,7 @@ def test_missing_data_raises(monkeypatch):
         def json(self):
             return {"data": {"popularTitles": None}}
 
-    monkeypatch.setattr(shudder.requests, "post", lambda *a, **k: FakeResponse())
+    monkeypatch.setattr(shudder.session, "post", lambda *a, **k: FakeResponse())
     with pytest.raises(shudder.ShudderError):
         shudder._query("popular", "movie", 20)
 
